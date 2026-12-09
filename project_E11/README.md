@@ -19,7 +19,9 @@ No D11 source or result file is modified by E11.
 Use the [portable Tcl entry point](../scripts/create_vivado_project.tcl) from
 the repository root with the selector `e11`. The FPGA part is `xc7a35tcpg236-1`.
 Choose a new output directory in a short ASCII path. Keep `project_E11.srcs`
-as the source tree and put generated Vivado state below `build/`.
+as the source tree and put generated Vivado state below `build/`. The earlier
+[scripts/create_project_E11.tcl](scripts/create_project_E11.tcl) is retained for
+historical reference.
 
 ```text
 vivado -mode batch -source scripts/create_vivado_project.tcl -tclargs e11 build/e11

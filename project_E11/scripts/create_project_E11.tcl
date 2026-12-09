@@ -1,4 +1,6 @@
-# Rebuild the independent Vivado project for the E11 Decode256 continuation.
+# Historical E11-only reconstruction script retained for early run provenance.
+# Supported project entry point: ../../scripts/create_vivado_project.tcl (e11).
+# Historical behavior is preserved below.
 # Source files stay under project_E11.srcs; generated Vivado state is disposable.
 
 # Do not call `file normalize` here. Vivado 2024.1 on Windows expands an 8.3

@@ -18,9 +18,10 @@
 /project_E11/stage6_popcount/work/
 /project_E11/stage6_popcount_4t/work/
 
-# Keep only the reproducible E11 XPR from its generated project directory.
-/project_E11/vivado/*
-!/project_E11/vivado/project_E11.xpr
+# Generated projects use build/ or the historical vivado/ output directory.
+*.xpr
+**/vivado/
+/vivado.log
 
 # Package/dependency caches
 **/node_modules/

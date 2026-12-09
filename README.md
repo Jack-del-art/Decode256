@@ -87,13 +87,29 @@ foreach ($shape in '1x256', '2x128', '4x64', '8x32', '16x16') {
 }
 ```
 
-### 工具链入口
+### 最小复现命令
 
-在仓库根目录运行 Vivado 工程重建命令。可将 `e11` 改为 `c11` 或 `d11`。使用尚不存在的输出目录。
+从仓库根目录运行。将 Vivado 2024.1 的 `bin` 加入 PATH 后，在 Windows PowerShell 中用唯一推荐的 [Tcl 入口](scripts/create_vivado_project.tcl) 创建 C11、D11、E11 工程。首次运行使用尚不存在的 `build/vivado-*` 输出目录。
 
-```text
-vivado -mode batch -source scripts/create_vivado_project.tcl -tclargs e11 build/e11
+```powershell
+$vivado = (Get-Command vivado.bat -ErrorAction Stop).Source
+New-Item -ItemType Directory -Force -Path build | Out-Null
+foreach ($variant in 'c11', 'd11', 'e11') {
+    & $vivado -mode batch -nojournal -log "build/vivado-$variant.log" -source scripts/create_vivado_project.tcl -tclargs $variant "build/vivado-$variant"
+    if ($LASTEXITCODE -ne 0) { throw "Vivado rebuild failed: $variant" }
+}
 ```
+
+在装有 Verilator 5.018、C++ 编译器与 Make 的 Linux 环境中，下列命令可运行 E11 的 1×256 K Sweep 验证。输出进入新的 `build/` 子目录。正式五形状回归和离线归档依赖见上表。
+
+```bash
+mkdir -p build
+run_dir=$(mktemp -d "$PWD/build/k-smoke.XXXXXX")
+RESULT_DIR="$run_dir/results" BUILD_DIR="$run_dir/obj" JOBS=4 \
+    bash project_E11/scripts/run_e11_k_formal_verilator.sh smoke
+```
+
+### 完整实验入口
 
 - **Vivado/XSim 2024.1**。在短 ASCII 路径下使用 [Vivado Tcl 入口](scripts/create_vivado_project.tcl) 重建所需版本。Stage 1 用 [M Sweep 脚本](project_D11/decode_stage1_results/decode256_m_sweep_N512_K256/run_decode256_m_sweep.ps1)，传入 `-ProjectRoot`、`-VivadoBin` 和新的 `-ResultDir`。Stage 4 用 [正式 WDATA 脚本](project_E11/stage4/run_wdata_formal_xsim.ps1)。Stage 5 用 [跨架构脚本](project_E11/stage5/run_m16_n512_k16_xsim.ps1) 的 `-FormalMissing`、`-BandwidthPilot`、`-Bandwidth32Only` 和 `-LongKPilot` 分别复现相应运行，历史复用点按冻结说明取回。传入本机 Vivado 路径、校验过的依赖包及新输出目录。
 - **Verilator 5.018**。用 [N Sweep](project_E11/scripts/run_e11_verilator_regression.sh) 的 `n` 模式和 [K Sweep](project_E11/scripts/run_e11_k_formal_verilator.sh) 的 `formal` 模式。精确复现时使用各自冻结包的 `source/`，以 `RESULT_DIR`、`BUILD_DIR` 指向新目录。Stage 4 可用 [跨仿真器脚本](project_E11/stage4/run_wdata_cross_sim.sh) 和冻结的 Stage 3 包复核。

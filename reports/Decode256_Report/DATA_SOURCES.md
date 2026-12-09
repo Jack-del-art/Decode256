@@ -1,10 +1,10 @@
 # Decode256 研究报告数据来源
 
-核对日期为 2026 年 12 月 2 日。版本基准为 Decode256 仓库提交 `15dae2b61eb761fa8a458cf2cfbaf507bef03156`。仓库根目录为本文件的上两级。正式归档根目录为 `<OFFLINE_ARCHIVE_ROOT>`，包名、精确 SHA256 和对应阶段见 [ARTIFACTS.md](../../ARTIFACTS.md)。本文优先使用冻结 CSV、冻结源码、原始日志和 OpenROAD JSON/STA 报告。桌面《Decode256.docx》提供研究主旨参考，原文件保持原样。
+本索引对应 [Concise 精简报告](Concise/Decode256_Research_Report_Concise.md)。`15dae2b` 是内部仓库的实验冻结版本。公开仓库的首个提交是 `247f512`。原始离线包的文件名、SHA256 与实验用途见 [ARTIFACTS.md](../../ARTIFACTS.md)。
 
 ## 正式性能表
 
-表 D-1。七张表合计 206 条，包含跨阶段重叠和复用基线。
+对应精简报告第 3 章表 3-1。七张正式 CSV 合计 206 条，包含跨阶段重叠和复用基线。
 
 | 数据 | 条数 | 正式表或原始指标 | 复现及核对 |
 | --- | ---: | --- | --- |
@@ -16,7 +16,7 @@
 | Stage 5B 带宽跨架构 | 18 | [CSV](../../project_E11/stage5/stage5b_wdata_results_20261124/decode256_stage5b_wdata_18points.csv) | [冻结说明](../../project_E11/stage5/STAGE5B_FREEZE_NOTES.txt) · 多模式入口的 `-BandwidthPilot`、`-Bandwidth32Only` |
 | Stage 5C 长 K | 6 | [CSV](../../project_E11/stage5/stage5c_k64_xsim_20261124/decode256_stage5c_k64_6points.csv) · [冻结原始指标](../../project_E11/stage5/stage5c_k64_xsim_20261124/benchmark.txt) | [运行依据](../../project_E11/stage5/stage5c_k64_frozen/RUN_INFO.txt) · 多模式入口的 `-LongKPilot` |
 
-时延复核使用 Stage 1–3 的最后 `tile_done` 窗口、Stage 4 的宿主/DUT 两套计时，以及 Stage 5 系列首个阵列输入到最后有用输出的含端点窗口。Stage 1–3 共 125 行满足报告式（2-4），Stage 5 的 E11 记录核对了末有用输出定标。Stage 2 的 N=512、Stage 3 的 K=256 和 Stage 4 的 unlimited 三组重叠点对五形状完全一致。Stage 5C CSV 为冻结 `benchmark.txt` 的字段展开，未改变原始指标。
+时延复核使用 Stage 1–3 的最后 `tile_done` 窗口、Stage 4 的宿主/DUT 两套计时，以及 Stage 5 系列首个阵列输入到最后有用输出的含端点窗口。Stage 1–3 共 125 行满足第 2.3 节的任务完成周期公式（2-3），Stage 5 的 E11 记录核对了末有用输出定标。Stage 2 的 N=512、Stage 3 的 K=256 和 Stage 4 的 unlimited 三组重叠点对五形状完全一致。Stage 5C CSV 为冻结 `benchmark.txt` 的字段展开，未改变原始指标。
 
 Stage 5 的 E11 方阵 M=N=16 行保留 [Verilator 终端摘录](../../project_E11/stage5/e11_m16_n16_verilator_terminal_excerpt.txt) 作为复用证据类型，其他点的原始仿真日志在相应冻结包内。阶段间向量族不同处仅对齐明示的周期或配额，不假定全部数值刺激相同。
 
@@ -33,27 +33,29 @@ Stage 5 的 E11 方阵 M=N=16 行保留 [Verilator 终端摘录](../../project_E
 | C11 跨 K 片段 | [K=64 适配器与 Testbench](../../project_C11/stage5/tb_c11_stage5c_k64.sv)，验证同一 PE 累加状态跨四块保留及抵消探针 |
 | D11 五形状最终指标 | [正本报告镜像](../../project_D11/decode_stage1_results/decode256_m_sweep_N512_K256/openroad/asap7/formal_3000ps_evidence/) 的 `logs`、`reports` 和 `designs`，取 `finish__design__instance__area__stdcell`、`finish__timing__*`、`finish__power__total`、`detailedroute__route__wirelength`、`detailedroute__route__drc_errors` |
 | E11 两形状原始 PPA | [正式汇总中原始报告摘录与路径](../../project_E11/stage6/DECODE256_CLOSEOUT_20261130.txt) · [原版 ORFS 配置和 SDC](../../project_E11/stage6/designs/asap7/)；额外数据来自原始 OpenROAD 终端摘录。完整 `6_finish.rpt` 等原件在服务器原版项目对应 `work/<配置>`。本稿未重新从服务器下载这些大报告 |
-| E11 成对综合后 STA | [正式结果表](../../project_E11/stage6_popcount_4t/POST_SYNTH_STA_RESULTS.csv) · [两份原始 STA 摘录目录](../../project_E11/stage6_popcount_4t/sta_evidence/) · G 盘 Stage 6 raw 包含完整 Yosys/ABC 日志、SDC、CPU 记录与源清单 |
+| E11 成对综合后 STA | [正式结果表](../../project_E11/stage6_popcount_4t/POST_SYNTH_STA_RESULTS.csv) · [两份原始 STA 摘录目录](../../project_E11/stage6_popcount_4t/sta_evidence/) · Stage 6 离线原始证据包含完整 Yosys/ABC 日志、SDC、CPU 记录与源清单 |
 | 平衡计数树及等价 | [计数树 RTL](../../project_E11/stage6_popcount_4t/rtl/e11/decode_256/decode256_col_count_256.sv) · [测试](../../project_E11/stage6_popcount_4t/sim/tb_stage6_popcount.sv) · [归纳脚本](../../project_E11/stage6_popcount_4t/scripts/check_count_induction.py) · [逐周期摘要](../../project_E11/stage6_popcount_4t/validation/sim.log) · [复现入口](../../project_E11/stage6_popcount_4t/REPRODUCE_STA.md) |
 
 E11 原始 PPA 的 16×16 是 II=16，1×256 是 II=256。原始后布线列路径端点为 `desc_expected[134]`，综合后成对 STA 的原版端点为 `desc_expected[125]`，两者代表不同报告阶段。列路径的弧数量和延迟分解采用已记录的原始工具输出与分析摘录。后布线未闭合的 Hold 以及原版 1×256 的 Setup 结果均在正文保留。
 
-## 图表来源
+## 精简报告图表与公式索引
 
-| 图表编号 | 成稿来源 |
+| 图表编号 | 数据或设计依据 |
 | --- | --- |
-| 表1-1 | 架构名称、工程代号、设计特点与实验用途，依据第 3.6 节、[项目说明](../../README.md) 和本索引中的正式实验记录。 |
-| 图3-1～图3-7 | 依据核心 RTL、Prefill 与 Decode 的输入接口和描述符组织绘制。图3-5 为相对传播时序，非 Testbench 实测绝对拍。 |
-| 图3-8 | [架构演进图](figures/f03_08_evolution.png)。依据 [Prefill 方阵顶层](../../project_C11/project_C11.srcs/sources_1/new/Array_fmac_shared_prefill_top.sv)、[Decode 基础阵列 RTL](../../project_D11/project_D11.srcs/sources_1/new/decode_256/PE_Array_decode_256_shared.sv)、[Decode 扩展阵列 RTL](../../project_E11/project_E11.srcs/sources_1/new/decode_256/PE_Array_decode_256_shared.sv) 及平衡计数树优化 RTL。 |
-| 图3-9 | [逐位计数与八层平衡归约](figures/f03_08_popcount.png)。对照 [Decode 扩展阵列的原始列掩码计数](../../project_E11/project_E11.srcs/sources_1/new/decode_256/PE_Array_decode_256_shared.sv) 和 [256 位平衡计数树 RTL](../../project_E11/stage6_popcount_4t/rtl/e11/decode_256/decode256_col_count_256.sv)。 |
-| 图5-1 | 按 D11 M Sweep 的正式 55 条记录重绘白底四面板图。 |
-| 图5-2 | [E11 N Sweep 出版概览](../../project_E11/results/stage2_n_sweep_analysis_20261119/publication_figures/fig00_n_sweep_overview.png)，直接复用。 |
-| 图5-3 | 用 K Sweep 正式 35 条记录重绘。 |
-| 图5-4 | [WDATA 正式图](../../project_E11/stage4/formal_xsim_20261121/wdata_formal_curves.png)，直接复用。 |
-| 图6-1、图6-2 | [短 K 图](../../project_E11/stage5/formal_k16_results/decode256_stage5_k16_curves.png) 和 [有限带宽图](../../project_E11/stage5/stage5b_wdata_results_20261124/decode256_stage5b_curves.png)，直接复用。 |
-| 图6-3 | 用六个 K=64 点的 `array_cycles` 重绘。 |
-| 图7-1 | D11 正式 JSON 与 E11 两组原始后布线字段，参见表7-1、7-2。 |
-| 图7-2 | 成对综合后原始 STA 与正式表，只使用列掩码路径与全局 Setup WS。 |
+| 表 1-1 | C11、D11、E11 与优化版的工程版本、设计特点和实验用途，见第 1.2 节及[项目说明](../../README.md)。 |
+| 图 2-1～图 2-3 | 五种固定物理形状、Decode 数据通路与描述符、PE/FMAC 和共享 Finalizer。依据第 2.1 节及 C11、D11、E11 实际 RTL。 |
+| 图 2-4～图 2-5 | Prefill 整 Tile 输入与 Decode 波前输入，以及[工程版本演进图](figures/f03_08_evolution.png)。依据第 2.2 节及各版本控制与数据接口。 |
+| 表 3-1 | 七类正式实验的配置与带宽口径，完整记录见上方各 CSV。 |
+| 图 3-1～图 3-4 | 第 3.1～3.4 节的 M、N、K 和 WDATA Sweep，分别使用 55、35、35、30 条正式 CSV 记录。 |
+| 表 4-1、图 4-1 | 第 4.1 节无限带宽短 K 对比，使用 Stage 5 的 27 条记录。 |
+| 表 4-2、图 4-2 | 第 4.2 节有限带宽对比，使用 Stage 5B 的 18 条记录。 |
+| 表 4-3、图 4-3 | 第 4.3 节长 K 对比，使用 Stage 5C 的 6 条记录。 |
+| 表 5-1、表 5-2、图 5-1 | 第 5.1 节 D11 五形状原始物理报告及 E11 两形状原始后布线摘录。 |
+| 图 5-2 | 第 5.2 节的[逐位计数与八层平衡归约](figures/f03_08_popcount.png)。对照 E11 原始列掩码计数 RTL 与[平衡计数树 RTL](../../project_E11/stage6_popcount_4t/rtl/e11/decode_256/decode256_col_count_256.sv)。 |
+| 表 5-3、图 5-3 | 第 5.3 节的[成对综合后 STA 正式结果表](../../project_E11/stage6_popcount_4t/POST_SYNTH_STA_RESULTS.csv)和报告。图 5-3 展示两个 Setup Slack 指标。 |
+| 表 6-1 | 第 6.1 节汇总正式性能实验覆盖的阵列选型场景。 |
+
+第 2.3 节的式（2-1）定义 GEMM 和有用乘加量，式（2-2）定义 Tile 数和利用率，式（2-3）是任务完成周期模型。第 2.4 节的式（2-4）描述阵列边界流量与输入搬运时间下界。
 
 PNG 供 Word 嵌入；有同名 SVG 时可用于后续矢量编辑。四项外部引用为原论文发布页、ASAP7 项目提供的期刊索引及 OpenROAD 官方文档，只用于背景和工具定义。具体研究数字均来自上述项目证据。
 
