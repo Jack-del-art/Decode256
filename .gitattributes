@@ -1,0 +1,38 @@
+* text=auto
+
+*.sv  text eol=lf
+*.svh text eol=lf
+*.v   text eol=lf
+*.vh  text eol=lf
+*.tcl text eol=lf
+*.sdc text eol=lf
+*.mk  text eol=lf
+*.py  text eol=lf
+*.md  text eol=lf
+*.json text eol=lf
+*.csv -text
+*.sh  text eol=lf
+
+# SHA256 manifests refer to exact bytes for these frozen files.
+/project_E11/stage6_popcount_4t/validation/** -text whitespace=cr-at-eol,-blank-at-eol
+/project_E11/results/stage3_k_formal/** -text
+/project_E11/results/stage3_k_formal/*.csv whitespace=cr-at-eol
+/project_E11/stage4/formal_xsim_20261121/decode256_k_sweep_M1_N512_35rows.csv -text whitespace=cr-at-eol
+
+# Check new code normally and preserve historic whitespace in frozen snapshots.
+/project_E11/scripts/parse_e11_n_metrics.py whitespace=-blank-at-eof
+/project_E11/scripts/run_e11_verilator_regression.sh whitespace=-blank-at-eof
+/project_E11/stage6/rtl/** whitespace=-blank-at-eol,-blank-at-eof
+/project_E11/stage6/rtl/c11/array_config.vh -text whitespace=cr-at-eol
+/project_E11/stage6_popcount/rtl/** whitespace=-blank-at-eol
+/project_E11/stage6_popcount/validation*/xelab*.log whitespace=-blank-at-eol
+/project_E11/stage6_popcount_4t/rtl/** whitespace=-blank-at-eol
+
+*.xlsx binary
+*.png  binary
+*.webp binary
+*.xpr  binary
+
+# Public deployment manifests verify the exact bytes.
+/project_E11/stage6/** -text
+/project_E11/stage6_popcount_4t/** -text

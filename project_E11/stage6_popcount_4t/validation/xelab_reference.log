@@ -1,0 +1,23 @@
+Vivado Simulator v2024.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: <LOCAL_DRIVE>/vivadoo/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe tb_stage6_popcount -s tb_stage6_popcount 
+Multi-threading is on. Using 18 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.decode256_col_count_256_default
+Compiling module work.fp16_unpack
+Compiling module work.csa3_2
+Compiling module work.FMAC_accum_core
+Compiling module work.PE_fmac_accum
+Compiling module work.PE_result_tree_tagged_16
+Compiling module work.lod
+Compiling module work.FMAC_finalizer_default
+Compiling module work.PE_Array_decode_256_shared_defau...
+Compiling module work.Decode_systolic_256_flat_default
+Compiling module work.tb_stage6_popcount
+Built simulation snapshot tb_stage6_popcount

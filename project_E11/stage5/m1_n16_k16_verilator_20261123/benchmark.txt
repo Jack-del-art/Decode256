@@ -1,0 +1,6 @@
+C11_M1_METRIC shape=16x16 M=1 N=16 K=16 WDATA=unlimited accept_edge=2 first_boundary_edge=3 last_useful_edge=54 last_output_edge=69 done_edge=70 array_useful_cycles=52 array_all_cycles=67 array_done_cycles=68 native_useful_cycles=53 a_words=256 b_words=256 padding_a_words=240 array_ab_peak=32 useful_results=16 emitted_results=256
+PASS: Stage 5 C11 native padded M=1
+E11_M1_METRIC shape=16x16 M=1 N=16 K=16 WDATA=unlimited accept_edge=2 first_boundary_edge=2 last_useful_edge=53 last_output_edge=53 done_edge=54 array_useful_cycles=52 array_all_cycles=52 array_done_cycles=53 a_words=16 b_words=256 padding_a_words=0 array_ab_peak=17 useful_results=16 emitted_results=16
+PASS: Stage 5 E11 16x16 M=1
+E11_M1_METRIC shape=1x256 M=1 N=16 K=16 WDATA=unlimited accept_edge=2 first_boundary_edge=2 last_useful_edge=53 last_output_edge=53 done_edge=54 array_useful_cycles=52 array_all_cycles=52 array_done_cycles=53 a_words=16 b_words=256 padding_a_words=0 array_ab_peak=17 useful_results=16 emitted_results=16
+PASS: Stage 5 E11 1x256 M=1

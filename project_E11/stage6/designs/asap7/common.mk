@@ -1,0 +1,16 @@
+STAGE6_ROOT := $(abspath $(dir $(lastword $(MAKEFILE_LIST)))/../..)
+export SDC_FILE = $(STAGE6_ROOT)/designs/asap7/constraint.sdc
+export PLATFORM = asap7
+export ABC_AREA = 0
+export CORNER = TC
+export CORE_UTILIZATION = 40
+export CORE_ASPECT_RATIO = 1
+export CORE_MARGIN = 2
+export PLACE_DENSITY = 0.65
+export TNS_END_PERCENT = 100
+export SYNTH_HDL_FRONTEND = slang
+export YOSYS_FLAGS += -sv
+export ENABLE_PLACE_REPAIR_TIMING = 0
+export SLEW_MARGIN = 25
+export SKIP_INCREMENTAL_REPAIR = 0
+export DETAILED_METRICS = 1

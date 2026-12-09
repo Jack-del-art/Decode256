@@ -1,0 +1,29 @@
+Decode256 Stage 6 balanced column-count synthesis and STA, four-thread runner
+
+This copy comes from decode256_stage6_popcount_20261130.tar.gz
+SHA256 a4ac8e72e7137543f556798185b726704aca0657f871ceb3b908263ea26844b6.
+The active RTL, synthesis design configuration, SDC, STA script and
+functional validation evidence are byte-identical to that bundle.
+
+Use bash scripts/run_4t.sh check for a finite live resource check.
+Use bash scripts/run_4t.sh start for the strict policy.
+Where lab policy permits sharing with broad-affinity processes, use
+bash scripts/run_4t.sh start --shared. This explicitly allows those masks
+to overlap and applies nice -n 10 to this job's synthesis and both STA runs.
+Both policies avoid the physical cores of identified pinned jobs, including
+their SMT siblings. Prefer four cores on one NUMA node and socket. If no
+node/socket has four, the planner can pick four unreserved cores across
+nodes. Processes can change affinity or be launched after the snapshot.
+
+The launch log records the sampled CPU usage and selected mask. The run
+records NUM_CORES/OMP settings, effective niceness and the accepted mask in
+work/e11_decode_1x256_ii256/cpu_policy.txt. The two STA reports also print
+POST_SYNTH_OPENROAD_THREADS=4 and use the same OpenROAD arguments.
+
+The original serial netlist was synthesized in the historical 8-core run.
+The balanced netlist is synthesized with NUM_CORES=4. Both synthesized
+checkpoints are analyzed with four OpenROAD threads under the same
+ASAP7 TC library configuration, shared 3000 ps SDC, and report script.
+Compare path slack, global setup WS/TNS and synthesized area. CPU count,
+niceness, locality and concurrent jobs can affect elapsed time and peak
+resource use. Thread-dependent synthesis choices cannot be ruled out.

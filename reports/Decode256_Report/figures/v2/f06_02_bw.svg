@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="810" viewBox="0 0 1500 810" font-family="Microsoft YaHei, sans-serif"><rect x="0" y="0" width="1500" height="810" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="139" y="35" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="700" fill="#1d2935">M=1　端到端延迟（cycles）</text>
+<line x1="139" y1="294.0" x2="699" y2="294.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="125" y="294.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">280</text>
+<line x1="139" y1="239.0" x2="699" y2="239.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="125" y="239.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">295</text>
+<line x1="139" y1="184.0" x2="699" y2="184.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="125" y="184.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">310</text>
+<line x1="139" y1="129.0" x2="699" y2="129.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="125" y="129.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">325</text>
+<line x1="139" y1="74.0" x2="699" y2="74.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="125" y="74.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">340</text>
+<text x="139.0" y="320" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">16</text>
+<text x="419.0" y="320" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">32</text>
+<text x="699.0" y="320" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">∞</text>
+<line x1="139.0" y1="250.0" x2="419.0" y2="250.0" stroke="#166491" stroke-width="4"/>
+<line x1="419.0" y1="250.0" x2="699.0" y2="250.0" stroke="#166491" stroke-width="4"/>
+<rect x="135.0" y="246.0" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<rect x="415.0" y="246.0" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<rect x="695.0" y="246.0" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<line x1="139.0" y1="217.0" x2="419.0" y2="250.0" stroke="#a73e4d" stroke-width="4"/>
+<line x1="419.0" y1="250.0" x2="699.0" y2="250.0" stroke="#a73e4d" stroke-width="4"/>
+<rect x="135.0" y="213.0" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<rect x="415.0" y="246.0" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<rect x="695.0" y="246.0" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<line x1="139.0" y1="132.66666666666666" x2="419.0" y2="217.0" stroke="#566879" stroke-width="4"/>
+<line x1="419.0" y1="217.0" x2="699.0" y2="246.33333333333334" stroke="#566879" stroke-width="4"/>
+<rect x="135.0" y="128.66666666666666" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<rect x="415.0" y="213.0" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<rect x="695.0" y="242.33333333333334" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<text x="884" y="35" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="700" fill="#1d2935">M=4　端到端延迟（对数 cycles）</text>
+<line x1="884" y1="294.0" x2="1444" y2="294.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="870" y="294.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">256</text>
+<line x1="884" y1="239.0" x2="1444" y2="239.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="870" y="239.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">384</text>
+<line x1="884" y1="184.0" x2="1444" y2="184.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="870" y="184.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">576</text>
+<line x1="884" y1="129.0" x2="1444" y2="129.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="870" y="129.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">864</text>
+<line x1="884" y1="74.0" x2="1444" y2="74.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="870" y="74.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">1296</text>
+<text x="884.0" y="320" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">16</text>
+<text x="1164.0" y="320" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">32</text>
+<text x="1444.0" y="320" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">∞</text>
+<line x1="884.0" y1="101.26684175346242" x2="1164.0" y2="101.26684175346242" stroke="#166491" stroke-width="4"/>
+<line x1="1164.0" y1="101.26684175346242" x2="1444.0" y2="101.26684175346242" stroke="#166491" stroke-width="4"/>
+<rect x="880.0" y="97.26684175346242" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<rect x="1160.0" y="97.26684175346242" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<rect x="1440.0" y="97.26684175346242" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<line x1="884.0" y1="250.80280531846165" x2="1164.0" y2="274.7655825461714" stroke="#a73e4d" stroke-width="4"/>
+<line x1="1164.0" y1="274.7655825461714" x2="1444.0" y2="274.7655825461714" stroke="#a73e4d" stroke-width="4"/>
+<rect x="880.0" y="246.80280531846165" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<rect x="1160.0" y="270.7655825461714" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<rect x="1440.0" y="270.7655825461714" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<line x1="884.0" y1="242.21706834415062" x2="1164.0" y2="270.2436074660656" stroke="#566879" stroke-width="4"/>
+<line x1="1164.0" y1="270.2436074660656" x2="1444.0" y2="274.3065408545161" stroke="#566879" stroke-width="4"/>
+<rect x="880.0" y="238.21706834415062" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<rect x="1160.0" y="266.2436074660656" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<rect x="1440.0" y="270.3065408545161" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<text x="139" y="386" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="700" fill="#1d2935">M=1　供数等待（cycles）</text>
+<line x1="139" y1="645.0" x2="699" y2="645.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="125" y="645.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">0</text>
+<line x1="139" y1="590.0" x2="699" y2="590.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="125" y="590.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">10</text>
+<line x1="139" y1="535.0" x2="699" y2="535.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="125" y="535.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">20</text>
+<line x1="139" y1="480.0" x2="699" y2="480.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="125" y="480.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">30</text>
+<line x1="139" y1="425.0" x2="699" y2="425.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="125" y="425.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">40</text>
+<text x="139.0" y="671" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">16</text>
+<text x="419.0" y="671" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">32</text>
+<text x="699.0" y="671" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">∞</text>
+<line x1="139.0" y1="645.0" x2="419.0" y2="645.0" stroke="#166491" stroke-width="4"/>
+<line x1="419.0" y1="645.0" x2="699.0" y2="645.0" stroke="#166491" stroke-width="4"/>
+<rect x="135.0" y="641.0" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<rect x="415.0" y="641.0" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<rect x="695.0" y="641.0" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<line x1="139.0" y1="595.5" x2="419.0" y2="645.0" stroke="#a73e4d" stroke-width="4"/>
+<line x1="419.0" y1="645.0" x2="699.0" y2="645.0" stroke="#a73e4d" stroke-width="4"/>
+<rect x="135.0" y="591.5" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<rect x="415.0" y="641.0" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<rect x="695.0" y="641.0" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<line x1="139.0" y1="474.5" x2="419.0" y2="601.0" stroke="#566879" stroke-width="4"/>
+<line x1="419.0" y1="601.0" x2="699.0" y2="645.0" stroke="#566879" stroke-width="4"/>
+<rect x="135.0" y="470.5" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<rect x="415.0" y="597.0" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<rect x="695.0" y="641.0" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<text x="884" y="386" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="700" fill="#1d2935">M=4　供数等待（cycles）</text>
+<line x1="884" y1="645.0" x2="1444" y2="645.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="870" y="645.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">0</text>
+<line x1="884" y1="590.0" x2="1444" y2="590.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="870" y="590.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">20</text>
+<line x1="884" y1="535.0" x2="1444" y2="535.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="870" y="535.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">40</text>
+<line x1="884" y1="480.0" x2="1444" y2="480.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="870" y="480.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">60</text>
+<line x1="884" y1="425.0" x2="1444" y2="425.0" stroke="#d7e0e7" stroke-width="2"/>
+<text x="870" y="425.0" text-anchor="end" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">80</text>
+<text x="884.0" y="671" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">16</text>
+<text x="1164.0" y="671" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">32</text>
+<text x="1444.0" y="671" text-anchor="middle" dominant-baseline="middle" font-size="21" font-weight="400" fill="#1d2935">∞</text>
+<line x1="884.0" y1="645.0" x2="1164.0" y2="645.0" stroke="#166491" stroke-width="4"/>
+<line x1="1164.0" y1="645.0" x2="1444.0" y2="645.0" stroke="#166491" stroke-width="4"/>
+<rect x="880.0" y="641.0" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<rect x="1160.0" y="641.0" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<rect x="1440.0" y="641.0" width="8" height="8" fill="#166491" stroke="none" stroke-width="0"/>
+<line x1="884.0" y1="488.25" x2="1164.0" y2="645.0" stroke="#a73e4d" stroke-width="4"/>
+<line x1="1164.0" y1="645.0" x2="1444.0" y2="645.0" stroke="#a73e4d" stroke-width="4"/>
+<rect x="880.0" y="484.25" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<rect x="1160.0" y="641.0" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<rect x="1440.0" y="641.0" width="8" height="8" fill="#a73e4d" stroke="none" stroke-width="0"/>
+<line x1="884.0" y1="427.75" x2="1164.0" y2="620.25" stroke="#566879" stroke-width="4"/>
+<line x1="1164.0" y1="620.25" x2="1444.0" y2="645.0" stroke="#566879" stroke-width="4"/>
+<rect x="880.0" y="423.75" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<rect x="1160.0" y="616.25" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<rect x="1440.0" y="641.0" width="8" height="8" fill="#566879" stroke="none" stroke-width="0"/>
+<text x="750" y="717" text-anchor="middle" dominant-baseline="middle" font-size="25" font-weight="700" fill="#1d2935">WDATA（FP16 words/宿主时钟周期），N=256，K=16</text>
+<text x="750" y="751" text-anchor="middle" dominant-baseline="middle" font-size="22" font-weight="400" fill="#1d2935">C11 等待整 Tile，E11 计暂停推进。指标口径见正文</text>
+<line x1="160.0" y1="787" x2="205.0" y2="787" stroke="#566879" stroke-width="5"/>
+<text x="220.0" y="787" text-anchor="start" dominant-baseline="middle" font-size="26" font-weight="400" fill="#1d2935">C11 16×16</text>
+<line x1="560.0" y1="787" x2="605.0" y2="787" stroke="#a73e4d" stroke-width="5"/>
+<text x="620.0" y="787" text-anchor="start" dominant-baseline="middle" font-size="26" font-weight="400" fill="#1d2935">E11 16×16</text>
+<line x1="960.0" y1="787" x2="1005.0" y2="787" stroke="#166491" stroke-width="5"/>
+<text x="1020.0" y="787" text-anchor="start" dominant-baseline="middle" font-size="26" font-weight="400" fill="#1d2935">E11 1×256</text></svg>

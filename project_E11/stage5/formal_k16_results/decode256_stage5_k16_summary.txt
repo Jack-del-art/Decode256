@@ -1,0 +1,30 @@
+Decode256 Stage 5 K=16 formal comparison
+27/27 PASS. 12 prior points reused and 15 new points verified in XSim 2024.1.
+All workloads use WDATA=unlimited and local zero seeds. Metrics are measured at the array boundary.
+Latency includes the first boundary input edge and the last useful output edge.
+Drain ends on the last physical output edge. Tile done cycles are recorded separately.
+Useful MAC/cycle is M*N*K divided by useful latency. Ingress counts A+B FP16 words, including C11 padding and repeated operand delivery.
+C11 output coordinates are determined by native column and per-column row/tile order. E11 checks explicit result tags.
+All implementations share identical FP16 operands within each workload. N=16 retains legacy small vectors; N=256/512 use the wide-vector prefix family.
+The reused E11 16x16 M=16,N=16 point is sourced from the user's Verilator terminal transcript. Other rows cite their simulator logs.
+All E11 points use the Stage 3 frozen RTL. The C11 source set was hash-matched to the original Stage 5 bundles and XSim source copies.
+
+Each cell: useful cycles/drain cycles; input words; useful MAC/cycle.
+Workload | C11 Prefill 16x16 | E11 Decode 16x16 | E11 Decode 1x256
+M=1 N=16 | 52/67; 512; 4.92 | 52/52; 272; 4.92 | 52/52; 272; 4.92
+M=1 N=256 | 292/307; 8192; 14.03 | 292/292; 4352; 14.03 | 292/292; 4112; 14.03
+M=1 N=512 | 548/563; 16384; 14.95 | 548/548; 8704; 14.95 | 548/548; 8224; 14.95
+M=4 N=16 | 55/67; 512; 18.62 | 55/55; 320; 18.62 | 820/820; 1088; 1.25
+M=4 N=256 | 295/307; 8192; 55.54 | 295/295; 5120; 55.54 | 1060/1060; 16448; 15.46
+M=4 N=512 | 551/563; 16384; 59.47 | 551/551; 10240; 59.47 | 2084/2084; 32896; 15.72
+M=16 N=16 | 67/67; 512; 61.13 | 67/67; 512; 61.13 | 3892/3892; 4352; 1.05
+M=16 N=256 | 307/307; 8192; 213.47 | 307/307; 8192; 213.47 | 4132/4132; 65792; 15.86
+M=16 N=512 | 563/563; 16384; 232.81 | 563/563; 16384; 232.81 | 8228/8228; 131584; 15.93
+
+M=4,N=16: useful cycles 55/55/820; C11 padding A=192 words, E11 wide repeats B 4 times.
+M=4,N=256: useful cycles 295/295/1060; C11 padding A=3072 words, E11 wide repeats B 4 times.
+M=4,N=512: useful cycles 551/551/2084; C11 padding A=6144 words, E11 wide repeats B 4 times.
+N=256,M=1: E11 1x256 uses 1 column tile and 1 row tile(s), 292 useful cycles, A=16, B=4096.
+N=256,M=4: E11 1x256 uses 1 column tile and 4 row tile(s), 1060 useful cycles, A=64, B=16384.
+N=256,M=16: E11 1x256 uses 1 column tile and 16 row tile(s), 4132 useful cycles, A=256, B=65536.
+Scope: these are K=16, unlimited-bandwidth RTL cycle and boundary-traffic results. Other K, capped WDATA, PPA, and physical-memory traffic require separate evidence.

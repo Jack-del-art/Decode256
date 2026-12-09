@@ -1,0 +1,29 @@
+Decode256 Stage 5 formal K=16, unlimited WDATA
+Coverage: M=1,4,16; N=16,256,512; C11 Prefill 16x16, E11 Decode 16x16
+and E11 Decode 1x256. 27/27 PASS; 12 reused and 15 newly simulated points.
+
+The formal CSV's source field is relative to project_E11/stage5.
+For E11 16x16 at M=N=16, the archived input is the user-posted
+Verilator terminal excerpt, explicitly labelled as such in the CSV.
+The other 26 points are backed by original per-point simulator logs.
+
+Time is counted inclusively from the first A/B input at the array
+boundary. Useful latency ends at the last useful output, drain at the
+last actual output. Tile-done time is separate. Word counts cover valid
+A/B beats at the array boundary. They include padding and repeat feeds.
+The two vector families are preserved in the original and formal benches.
+
+The C11 RTL in this archive is the 15-file source set hash-matched to
+the historical Stage 5 packages and the local XSim runs. The E11 DUT
+comes from the separately frozen Stage 3 archive. Its outer SHA256 and
+member manifest are in dependencies/stage3, and the RTL is retained there.
+Historical testbench snapshots are under source_versions:
+  m1_n16_verilator and m1_n512_verilator contain the TBs/run scripts used
+  by the two three-point server packages.
+  m16_n16 contains the local C11/E11 TB versions and the original server
+  E11 square TB and runner.
+  m16_n512_xsim contains the earlier two benches and shared vector header
+  copied from the successful simulator's source snapshot.
+The 15 new points use the formal testbenches and XSim runner under
+project_C11/stage5 and project_E11/stage5, with -FormalMissing.
+No generated build libraries are needed for data provenance.

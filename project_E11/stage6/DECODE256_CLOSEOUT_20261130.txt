@@ -1,0 +1,150 @@
+Decode256 实验汇总与最小验收
+更新日期 2026-12-01，Asia/Shanghai
+
+1. 主线状态
+
+Stage 1–5 的 RTL 性能实验已完成并冻结。D11 五种 Decode 阵列和 E11 两种
+Decode 阵列已有原始布局布线结果。E11 1×256 平衡列计数树已通过功能和逐
+周期等价验证，并完成同口径综合后 STA，达到本轮最小验收条件。
+优化版完整布局布线和 C11 原生 Prefill 16×16 物理实现为可选补充。
+C11 OpenROAD 配置已保留。
+
+2. RTL 性能证据
+
+正式归档根目录
+<OFFLINE_ARCHIVE_ROOT>
+
+Stage 1  D11 M Sweep，55/55 PASS
+  N=512，K=256，M={1,2,4,8,16,32,64,128,256,512,1024}。
+  M=1/2/4/8 时最少周期分别由 1×256/2×128/4×64/8×32 获得。
+  M≥16 的已测点由 16×16 获得最少周期。
+  Stage_1_D11/decode256_stage1_evidence_20261022.tar.gz
+  Stage_1_D11/decode256_stage1_checkpoints_20261022.tar.gz
+  本地 M Sweep 表与曲线位于 project_D11/decode_stage1_results/decode256_m_sweep_N512_K256。
+
+Stage 2  E11 N Sweep，35/35 PASS
+  M=1，K=256，N={16,32,64,128,256,512,1024}。
+  N=16 时五形状都是 294 cycles。N=1024 时，1×256 与 16×16
+  分别为 1,302 和 16,422 cycles。正式数据使用 n_sweep_v3。
+  Stage_2_N_Sweep/decode256_e11_stage2_n_sweep_20261119.tar.gz
+
+Stage 3  E11 K Sweep，35/35 PASS
+  M=1，N=512，K={16,32,64,128,256,512,1024}，tile II=max(K,COLS)。
+  K=16 时五形状都是 550 cycles。K=1024 时，1×256 与 16×16
+  分别为 2,326 和 32,806 cycles。
+  和 Pilot 重叠的 20 点以及 Stage 2 的五个 K=256 点逐周期一致。
+  Stage_3_K_Sweep_Formal/decode256_e11_stage3_k_sweep_frozen_20261120.tar.gz
+  早期复跑材料位于 Stage_3_Pilot_补充材料。
+
+Stage 4  公共 WDATA Sweep，30/30 PASS
+  M=1，N=512，K=256，WDATA={unlimited,32,40,64,128,256} FP16 words/cycle。
+  五形状共用 512-word FIFO 和供数顺序。XSim 与 Verilator 正式结果逐项一致，
+  五个 unlimited 点复现 Stage 3。1×256 相对 16×16 的周期加速从
+  unlimited 的 10.42× 降到 WDATA=32 时的 1.98×。
+  Stage_4_WDATA/decode256_e11_stage4_wdata_formal_20261121.tar.gz
+  Stage_4_WDATA/decode256_e11_stage4_verilator_evidence_20261121.tar.gz
+
+Stage 5  Prefill/Decode 同负载对比，27/27 PASS
+  M={1,4,16}，N={16,256,512}，K=16，unlimited。比较顺序为
+  C11 16×16、E11 16×16、E11 1×256。M=1、N=256 时三者最后有效输出
+  均为 292 cycles，边界输入分别为 8,192、4,352、4,112 个 FP16 words。
+  M=4、N=256 时有效输出分别为 295、295、1,060 cycles。
+  C11 的无效填充输出计入排空与物理输出统计。
+  Stage_5_K16/decode256_e11_stage5_k16_formal_unlimited_frozen_20261123.tar.gz
+
+Stage 5B  小带宽对比，18/18 PASS
+  M={1,4}，N=256，K=16，WDATA={unlimited,16,32}，三种实现。
+  C11 与 E11 两个方阵的端到端差值在 WDATA=16/32/unlimited 下，
+  M=1 时为 23/9/1 cycles，M=4 时为 23/10/1 cycles。
+  Stage_5B_WDATA/decode256_e11_stage5b_wdata_frozen_20261124.tar.gz
+
+Stage 5C  长 K 代表点，6/6 PASS
+  M={1,4}，N=256，K=64，unlimited，三种实现。
+  M=1 时有效输出延迟为 1,060/1,060/340 cycles，
+  M=4 时为 1,063/1,063/1,108 cycles。
+  C11 适配器连续累加四个 K=16 片段，最终只舍入一次。
+  长 K 的 C11 功能结果应标注适配器，E11 方阵使用 II=64。
+  Stage_5C_K64/decode256_e11_stage5c_k64_frozen_20261125.tar.gz
+
+3. 已完成的物理实现
+
+共同记录 ASAP7、TC、3000 ps。表中 Setup/Hold 是最终 worst slack，
+面积使用明确的 stdcell 字段，Fmax 使用 core_clk 的单时钟结果。
+功耗为工具报告估算值。
+
+设计与配置               面积 µm²  Setup ps    Hold ps    Fmax MHz  功耗 W    DRT DRC
+D11 1×256               360557      +148.616   -147.371   350.707   0.438855    0
+D11 2×128               359836      +139.045   -150.410   349.534   0.506872    0
+D11 4×64                359513       +24.120   -144.752   336.035   0.631676    0
+D11 8×32                359295       +17.194   -154.563   335.255   0.755472    0
+D11 16×16               359955      +107.645   -147.759   345.739   0.767725    0
+E11 16×16，II=16        360049       +15.8944  -154.230   350.926   0.768506    0
+E11 1×256，II=256       361460    -23588.700   -141.266   373.799   0.661745    0
+
+D11 为早期 Decode 基线，Stage 1 使用冻结的固定 II=256 架构。
+E11 两组原始实现同时改变了形状与 II。1×256 综合阶段面积比 16×16
+小 501 µm²，最终面积大 1,411 µm²（0.392%），总线长增加约 17.0%。
+两组持有原始 6_report.json、5_2_route.json、6_finish.rpt 和 6_final.*。
+E11 原始实验根目录
+<ORFS_ROOT>/flow/designs/asap7/Decode256_Stage6_20261125
+每个实验位于 work/<配置名>，报告使用 asap7/decode256_stage6_<配置名>_3000ps/base。
+
+E11 1×256 最差 setup 由 tile_col_mask[1] 发起，经列计数到 desc_expected。
+25,633.37 ps 数据路径中单元为 25,285.72 ps，连线为 347.61 ps，残差 0.04 ps。
+1,115 个单元弧包含 399 个半加器相关弧。原始 RTL 的列计数存在逐位依赖。
+io_clk 发起而 core_clk 捕获的输入路径计入全局 setup。
+1×256 的 373.799 MHz 仅代表 core_clk 单时钟指标。
+
+4. 优化版及最终验收
+
+已完成：独立 1×256 优化副本实现八层平衡列计数，保持 9 位结果、接口、
+描述符采样拍、II 和流水线级数。组合归纳检查通过 22,363 个子计数配对。
+XSim 验证 1,541 个二值掩码和 1 个 X/Z 向量，五类 tile 用例在 1,313 个
+周期的轨迹完全一致。服务器部署包的 SHA256 已校验。包内留存源码、测试
+和通过日志。本地部署包位于 project_E11/stage6_popcount/deploy。
+
+2026-12-01 完成优化版综合及成对 STA。使用相同库、共享 3000 ps SDC
+及同一 STA 脚本分析两份 1_synth.odb。原版加载现有 checkpoint。
+两份报告均输出 DECODE256_POST_SYNTH_STA_DONE，流程退出码为 0。
+优化实验根目录
+<ORFS_ROOT>/flow/designs/asap7/Decode256_Stage6_Popcount_4T
+收尾使用独立 4 线程副本，绑定 NUMA 0 的 CPU 0–3，共享策略为
+shared_unpinned，实际 niceness=10。两版 STA 都使用 4 线程，原始
+串行网表沿用历史 8 核综合产物。面积差值按本次观测记录。
+2026-12-01 核对两版 1_2_yosys.log。ABC 使用同一速度映射脚本、ASAP7
+Liberty 文件列表和禁用单元选项，两版均记录非数字参数 -D ore_period_ps。
+该参数按原样记录为共同的综合现象。3000 ps 约束由成对 STA 的 SDC 核验。
+原始报告保存在服务器上的 work/e11_decode_1x256_ii256 目录，包括
+baseline_post_synth_sta.rpt、balanced_post_synth_sta.rpt、synth.log、
+cpu_policy.txt 和 exit_code.txt。以下数值来自服务器终端摘录。
+
+综合后同阶段对照，ASAP7 TC，3000 ps
+指标                          原版串行              平衡树             差值
+列掩码路径 setup slack (ps)    -20,945.27           +1,330.23          +22,275.50
+全局 setup worst slack (ps)    -20,945.27             +602.66          +21,547.93
+全局 setup TNS (ps)         -2,681,117.75                0.00        +2,681,117.75
+综合单元面积 (µm²)                322,929             322,647               -282
+
+原版列掩码路径是 tile_col_mask[1] -> desc_expected[125]，也为全局最差。
+优化后该类最差路径是 tile_col_mask[1] -> desc_expected[107]。全局最差
+路径转为 desc_tag[231] -> tile_done_tag[5]，仍有 +602.66 ps 裕量。
+优化版在综合后 STA 通过 3000 ps setup，综合单元面积变化为 -0.0873%。
+该结论限于综合后阶段。优化版后布线 setup、hold、DRC 和最终面积待可选
+物理实现验证，原始两组 E11 后端结果仍是优化前 PPA 基线。
+
+可选：资源允许且 STA 结果值得继续时，做平衡版 1×256 完整布局布线，并按
+原始基线同口径报告 setup、hold、stdcell 面积和 DRC。C11 原生 Prefill
+16×16 OpenROAD 独立可选，配置位置为
+project_E11/stage6/designs/asap7/c11_prefill_16x16/config.mk。
+
+5. 最终结论的适用范围
+
+以已测 M/N/K 和 WDATA 范围讨论阵列形状与调度的性能取舍。
+C11 贡献功能正确性、RTL 周期和输入/输出边界流量对照。加入 C11 物理
+面积或能效指标需要对应物理证据。Stage 4/5B WDATA 是仿真供数模型，
+其外部接收量与阵列边界量分开记录。真实 DRAM 流量、可综合带宽控制器
+以及实际 workload 能耗分别需要独立证据。
+
+周期和物理结果分别注明配置与阶段。3000 ps 下 E11 1×256 原版的物理
+setup 未通过，原有 RTL 周期仍可用于同负载比较。七个原始后端结果均
+有负 hold slack，详细布线 DRC 和完整时序收敛分别报告。

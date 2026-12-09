@@ -1,0 +1,7 @@
+Decode256 Stage 5C. Frozen data from the 2026-11-24 XSim 2024.1 run.
+WDATA=unlimited, M={1,4}, N=256, K=64, six cases PASS.
+logs/benchmark.txt matches the six STAGE5C_METRIC records in the byte-verified raw sim logs.
+C11 RTL matches Stage 5 K16 archive and the XSim compile copy. E11 RTL matches Stage 3 archive and both XSim compile copies.
+C11 crosses four K16 fragments in one accumulator lifetime and finalizes once. E11 square uses II=64, wide II=256.
+array_cycles counts first array input to last useful output inclusive. drain_cycles ends at the last emitted output.
+XSim runner mode -LongKPilot requires original Stage 3 and Stage 5 archive pairs, identified by references/BASE_ARCHIVES_SHA256.txt.

@@ -1,0 +1,9 @@
+User-posted terminal excerpt from the Stage 5 E11 square single-point run.
+Source: results/stage5_e11_prefill16_20261123/benchmark.txt on [host redacted].
+The posted run verified the e11_stage5_prefill16_verilator_20261123.tar.gz
+upload and all members of decode256_e11_stage3_k_sweep_frozen_20261120.tar.gz.
+This is a transcript excerpt, not a locally downloaded simulator log.
+
+E11_METRIC M=16 N=16 K=16 WDATA=unlimited accept_edge=2 first_boundary_edge=2 last_output_edge=68 done_edge=69 array_cycles=67 a_words=256 b_words=256 array_ab_peak=32 results=256
+PASS: Stage 5 E11 16x16 equal workload
+exit_code=0

@@ -1,0 +1,20 @@
+Decode256 Stage 5B bandwidth pilot
+18/18 PASS. Six new WDATA=32 points. Six WDATA=16 and six unlimited bypass points reused.
+M=1,4; N=256; K=16; 512-word FIFO; common token budget; no cross-tile cache.
+The six unlimited bypass points match frozen Stage 5 array latency, drain, launch span and traffic.
+Both cycle counts include endpoints and count host clock edges. The first endpoint is the first external accepted word or the first array input. The last endpoint is the last useful output.
+C11 generates padding locally and waits for a complete tile. E11 advances only for complete waves. Its whole-DUT pause is a simulation model.
+Input wait counts native-ready cycles missing a complete tile for C11 and paused DUT edges for E11.
+Boundary inputs include local C11 padding. Model external receives charge repeat feeds and do not measure physical DRAM traffic.
+
+Useful output cycles shown as end-to-end/array. Last columns show boundary and model external A+B words.
+M | Architecture | Unlimited | WDATA=16 | WDATA=32 | Boundary | External
+1 | C11 Prefill 16×16 | 293/292 | 324/307 | 301/292 | 8192 | 4352
+1 | E11 Decode 16×16 | 292/292 | 301/301 | 292/292 | 4352 | 4352
+1 | E11 Decode 1×256 | 292/292 | 292/292 | 292/292 | 4112 | 4112
+4 | C11 Prefill 16×16 | 296/295 | 375/355 | 305/295 | 8192 | 5120
+4 | E11 Decode 16×16 | 295/295 | 352/352 | 295/295 | 5120 | 5120
+4 | E11 Decode 1×256 | 1060/1060 | 1060/1060 | 1060/1060 | 16448 | 16448
+
+M=1: C11 minus E11 square end-to-end gap at WDATA=16/32/unlimited is 23/9/1 cycles.
+M=4: C11 minus E11 square end-to-end gap at WDATA=16/32/unlimited is 23/10/1 cycles.

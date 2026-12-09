@@ -1,0 +1,6 @@
+Original Stage 6 deployment SHA256 f52cc49c345dc98cfb462e78365591c25c1940bfb5f40a459a97ecf6d1409348.
+Original 3000 ps SDC byte-compared. Active RTL delta is restricted to the column count source and the new combinational counter.
+Original Verilog source hash list is STAGE6_SOURCE_SHA256SUMS.txt. Original differing sources are kept under rtl/reference.
+XSim 2024.1 ran the same single-DUT bench with reference and balanced sources in separate libraries.
+Testbench checks 1,541 binary masks and an X/Z case, plus five back-to-back II=256 tile launches and 1,313 identical trace records.
+Post-synth experiment compares the existing serial 1_synth checkpoint and newly synthesized balanced RTL under the same available corner and SDC.

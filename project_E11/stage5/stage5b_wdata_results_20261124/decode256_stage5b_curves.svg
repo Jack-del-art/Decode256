@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="855" viewBox="0 0 1380 855" role="img" aria-labelledby="title desc">
+<title id="title">Decode256 Stage 5B bandwidth pilot</title>
+<desc id="desc">End-to-end latency and input wait for three arrays at M=1 and M=4.</desc>
+<rect width="1380" height="855" fill="#fff"/>
+<text x="60" y="54" font-family="Arial,sans-serif" font-size="36" text-anchor="start" fill="#24354a">Decode256 Stage 5B bandwidth pilot</text>
+<text x="60" y="87" font-family="Arial,sans-serif" font-size="20" text-anchor="start" fill="#24354a">N=256, K=16 · 16/32 FP16 words per cycle and unlimited bypass · 512-word FIFO</text>
+<polyline points="61,116 98,116" fill="none" stroke="#475569" stroke-width="3"/>
+<text x="107" y="122" font-family="Arial,sans-serif" font-size="18" text-anchor="start" fill="#24354a">C11 Prefill 16×16</text>
+<polyline points="381,116 418,116" fill="none" stroke="#09629c" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="427" y="122" font-family="Arial,sans-serif" font-size="18" text-anchor="start" fill="#24354a">E11 Decode 16×16</text>
+<polyline points="701,116 738,116" fill="none" stroke="#b74c1b" stroke-width="3" stroke-dasharray="4 4"/>
+<text x="747" y="122" font-family="Arial,sans-serif" font-size="18" text-anchor="start" fill="#24354a">E11 Decode 1×256</text>
+<text x="90" y="169" font-family="Arial,sans-serif" font-size="22" text-anchor="start" fill="#24354a">M=1 · End-to-end latency (cycles)</text>
+<polyline points="90,406 630,406" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="80" y="411" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">280</text>
+<polyline points="90,334 630,334" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="80" y="339" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">300</text>
+<polyline points="90,262 630,262" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="80" y="267" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">320</text>
+<polyline points="90,190 630,190" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="80" y="195" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">340</text>
+<polyline points="90,190 90,406 630,406" fill="none" stroke="#8290a0" stroke-width="1"/>
+<polyline points="465,190 465,406" fill="none" stroke="#a2afbd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="152" y="430" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">16</text>
+<text x="360" y="430" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">32</text>
+<text x="568" y="430" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">unlimited</text>
+<polyline points="152,247.60000000000002 360,330.4" fill="none" stroke="#475569" stroke-width="3"/>
+<circle cx="152" cy="247.60000000000002" r="6" fill="#475569"/>
+<circle cx="360" cy="330.4" r="6" fill="#475569"/>
+<circle cx="568" cy="359.2" r="6" fill="#475569"/>
+<polyline points="152,330.4 360,362.8" fill="none" stroke="#09629c" stroke-width="3" stroke-dasharray="9 6"/>
+<circle cx="152" cy="330.4" r="4.2" fill="#09629c"/>
+<circle cx="360" cy="362.8" r="4.2" fill="#09629c"/>
+<circle cx="568" cy="362.8" r="4.2" fill="#09629c"/>
+<polyline points="152,362.8 360,362.8" fill="none" stroke="#b74c1b" stroke-width="3" stroke-dasharray="4 4"/>
+<circle cx="152" cy="362.8" r="2.8" fill="#b74c1b"/>
+<circle cx="360" cy="362.8" r="2.8" fill="#b74c1b"/>
+<circle cx="568" cy="362.8" r="2.8" fill="#b74c1b"/>
+<text x="90" y="489" font-family="Arial,sans-serif" font-size="22" text-anchor="start" fill="#24354a">M=1 · Input wait (cycles)</text>
+<polyline points="90,726 630,726" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="80" y="731" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">0</text>
+<polyline points="90,672 630,672" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="80" y="677" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">20</text>
+<polyline points="90,618 630,618" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="80" y="623" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">40</text>
+<polyline points="90,564 630,564" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="80" y="569" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">60</text>
+<polyline points="90,510 630,510" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="80" y="515" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">80</text>
+<polyline points="90,510 90,726 630,726" fill="none" stroke="#8290a0" stroke-width="1"/>
+<polyline points="465,510 465,726" fill="none" stroke="#a2afbd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="152" y="750" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">16</text>
+<text x="360" y="750" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">32</text>
+<text x="568" y="750" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">unlimited</text>
+<polyline points="152,642.3 360,704.4" fill="none" stroke="#475569" stroke-width="3"/>
+<circle cx="152" cy="642.3" r="6" fill="#475569"/>
+<circle cx="360" cy="704.4" r="6" fill="#475569"/>
+<circle cx="568" cy="726" r="6" fill="#475569"/>
+<polyline points="152,701.7 360,726" fill="none" stroke="#09629c" stroke-width="3" stroke-dasharray="9 6"/>
+<circle cx="152" cy="701.7" r="4.2" fill="#09629c"/>
+<circle cx="360" cy="726" r="4.2" fill="#09629c"/>
+<circle cx="568" cy="726" r="4.2" fill="#09629c"/>
+<polyline points="152,726 360,726" fill="none" stroke="#b74c1b" stroke-width="3" stroke-dasharray="4 4"/>
+<circle cx="152" cy="726" r="2.8" fill="#b74c1b"/>
+<circle cx="360" cy="726" r="2.8" fill="#b74c1b"/>
+<circle cx="568" cy="726" r="2.8" fill="#b74c1b"/>
+<text x="755" y="169" font-family="Arial,sans-serif" font-size="22" text-anchor="start" fill="#24354a">M=4 · End-to-end latency (cycles) · log scale</text>
+<polyline points="755,406 1295,406" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="411" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">250</text>
+<polyline points="755,379.4197249132833 1295,379.4197249132833" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="384.4197249132833" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">300</text>
+<polyline points="755,337.4791625478207 1295,337.4791625478207" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="342.4791625478207" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">400</text>
+<polyline points="755,278.3672599231626 1295,278.3672599231626" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="283.3672599231626" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">600</text>
+<polyline points="755,236.42669755769998 1295,236.42669755769998" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="241.42669755769998" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">800</text>
+<polyline points="755,190 1295,190" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="195" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">1100</text>
+<polyline points="755,190 755,406 1295,406" fill="none" stroke="#8290a0" stroke-width="1"/>
+<polyline points="1130,190 1130,406" fill="none" stroke="#a2afbd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="817" y="430" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">16</text>
+<text x="1025" y="430" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">32</text>
+<text x="1233" y="430" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">unlimited</text>
+<polyline points="817,346.8880973753419 1025,377.0099528568111" fill="none" stroke="#475569" stroke-width="3"/>
+<circle cx="817" cy="346.8880973753419" r="6" fill="#475569"/>
+<circle cx="1025" cy="377.0099528568111" r="6" fill="#475569"/>
+<circle cx="1233" cy="381.3766387264212" r="6" fill="#475569"/>
+<polyline points="817,356.11572006600363 1025,381.8699992314719" fill="none" stroke="#09629c" stroke-width="3" stroke-dasharray="9 6"/>
+<circle cx="817" cy="356.11572006600363" r="4.2" fill="#09629c"/>
+<circle cx="1025" cy="381.8699992314719" r="4.2" fill="#09629c"/>
+<circle cx="1233" cy="381.8699992314719" r="4.2" fill="#09629c"/>
+<polyline points="817,195.40016884530093 1025,195.40016884530093" fill="none" stroke="#b74c1b" stroke-width="3" stroke-dasharray="4 4"/>
+<circle cx="817" cy="195.40016884530093" r="2.8" fill="#b74c1b"/>
+<circle cx="1025" cy="195.40016884530093" r="2.8" fill="#b74c1b"/>
+<circle cx="1233" cy="195.40016884530093" r="2.8" fill="#b74c1b"/>
+<text x="755" y="489" font-family="Arial,sans-serif" font-size="22" text-anchor="start" fill="#24354a">M=4 · Input wait (cycles)</text>
+<polyline points="755,726 1295,726" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="731" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">0</text>
+<polyline points="755,672 1295,672" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="677" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">20</text>
+<polyline points="755,618 1295,618" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="623" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">40</text>
+<polyline points="755,564 1295,564" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="569" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">60</text>
+<polyline points="755,510 1295,510" fill="none" stroke="#e0e6ee" stroke-width="1"/>
+<text x="745" y="515" font-family="Arial,sans-serif" font-size="16" text-anchor="end" fill="#24354a">80</text>
+<polyline points="755,510 755,726 1295,726" fill="none" stroke="#8290a0" stroke-width="1"/>
+<polyline points="1130,510 1130,726" fill="none" stroke="#a2afbd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="817" y="750" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">16</text>
+<text x="1025" y="750" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">32</text>
+<text x="1233" y="750" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#24354a">unlimited</text>
+<polyline points="817,512.7 1025,701.7" fill="none" stroke="#475569" stroke-width="3"/>
+<circle cx="817" cy="512.7" r="6" fill="#475569"/>
+<circle cx="1025" cy="701.7" r="6" fill="#475569"/>
+<circle cx="1233" cy="726" r="6" fill="#475569"/>
+<polyline points="817,572.1 1025,726" fill="none" stroke="#09629c" stroke-width="3" stroke-dasharray="9 6"/>
+<circle cx="817" cy="572.1" r="4.2" fill="#09629c"/>
+<circle cx="1025" cy="726" r="4.2" fill="#09629c"/>
+<circle cx="1233" cy="726" r="4.2" fill="#09629c"/>
+<polyline points="817,726 1025,726" fill="none" stroke="#b74c1b" stroke-width="3" stroke-dasharray="4 4"/>
+<circle cx="817" cy="726" r="2.8" fill="#b74c1b"/>
+<circle cx="1025" cy="726" r="2.8" fill="#b74c1b"/>
+<circle cx="1233" cy="726" r="2.8" fill="#b74c1b"/>
+<text x="60" y="807" font-family="Arial,sans-serif" font-size="17" text-anchor="start" fill="#24354a">Input wait counts native-ready cycles missing a complete tile for C11, and paused DUT edges for E11.</text>
+<text x="60" y="829" font-family="Arial,sans-serif" font-size="17" text-anchor="start" fill="#24354a">Unlimited is a bypass and is shown as a separate reference point.</text>
+</svg>

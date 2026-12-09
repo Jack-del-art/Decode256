@@ -1,0 +1,9 @@
+Stage 1 D11 ORFS reference revision: be0dca0b1fd41df54792b3012350cd52bccd99bb (D11 ran with Makefile and env.sh local changes).
+589ad161c147e28613cd72f8fed0992a3d8fc89ac7c7cc325e9a58cd85db5a5b  Stage_1_D11/decode256_stage1_evidence_20261022.tar.gz
+aa3cd1530e0fc716e7f118116a4303d04d8c73618c74231b6d5dec5ad7fdb7cb  Stage_5C_K64/decode256_e11_stage5c_k64_frozen_20261125.tar.gz
+Frozen RTL: C11 from Stage 5 K16 and E11 from Stage 3; both exactly match the Stage 5C XSim compile copies.
+SDC: byte copy of Stage 1 designs/asap7/Decode_systolic_16x16_top_3000ps/constraint.sdc. D11 wide/square executable statements match: True.
+PPA boundary: C11 native full tile I/O with wire-only flattening, E11 native streaming I/O with explicit TILE_II.
+C11 K64 adapter, E11 square II64, and Stage 5B bandwidth model are outside these configurations.
+0df17857aa1659d8f1937a112d04a0a193abf93bbe5f6daefeab88625f442e24  Stage_3_K_Sweep_Formal/decode256_e11_stage3_k_sweep_frozen_20261120.tar.gz
+c82e2ae345808a267f65fe512865eefa6230909da93d1cd39460e3c4692ee1cc  Stage_5_K16/decode256_e11_stage5_k16_formal_unlimited_frozen_20261123.tar.gz

@@ -1,0 +1,8 @@
+PASS count vectors=1541 simulator=XSim plus X/Z vector
+CASE tag=0 count=256 results=256 first=37 done=293
+CASE tag=1 count=1 results=1 first=548 done=549
+CASE tag=2 count=37 results=37 first=549 done=586
+CASE tag=3 count=7 results=7 first=806 done=1029
+CASE tag=4 count=0 results=0 first=0 done=0
+PASS Stage6 popcount workload cycles=1313 launched=5 zero_pending=287
+PASS Stage6 popcount cycle equality cycles=1313 simulator=XSim-2024.1

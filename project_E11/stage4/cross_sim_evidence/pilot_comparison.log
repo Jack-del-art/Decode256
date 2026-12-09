@@ -1,0 +1,7 @@
+PASS 1x256, WDATA=unlimited, cycles=790, stall_cycles=0, FP32 scoreboard=512/512
+PASS 1x256, WDATA=256, cycles=790, stall_cycles=0, FP32 scoreboard=512/512
+PASS 1x256, WDATA=32, cycles=4150, stall_cycles=3360, FP32 scoreboard=512/512
+PASS 16x16, WDATA=unlimited, cycles=8230, stall_cycles=0, FP32 scoreboard=512/512
+PASS 16x16, WDATA=256, cycles=8230, stall_cycles=0, FP32 scoreboard=512/512
+PASS 16x16, WDATA=32, cycles=8230, stall_cycles=0, FP32 scoreboard=512/512
+PASS: 6 exact pilot cross-simulator rows

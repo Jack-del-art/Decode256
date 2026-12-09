@@ -1,0 +1,61 @@
+Vivado Simulator v2024.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: <LOCAL_DRIVE>/vivadoo/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe tb_stage6_popcount -s tb_stage6_popcount 
+Multi-threading is on. Using 18 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+ERROR: [XSIM 43-3294] Signal EXCEPTION_ACCESS_VIOLATION received.
+Printing stacktrace...
+
+[0] (KiUserExceptionDispatcher+0x2e) [0x7ffeaa65a47e]
+[1] (ISIMC::VlogCompiler::exprHasXsimGeneratedNodeOrGeneratedTmp+0x947d) [0x7ff6ee5315dd]
+[2] (ISIMC::VlogCompiler::isInitialConstrucHasJoinNone+0xc95) [0x7ff6ee536e45]
+[3] (ISIMC::VlogCompiler::isInitialConstrucHasJoinNone+0x707) [0x7ff6ee5368b7]
+[4] (ISIMC::VlogCompiler::transform+0x4e5fb) [0x7ff6ee58cfab]
+[5] (Verific::VeriVisitor::Visit+0x63) [0x7ffdd55d1433]
+[6] (ISIMC::VlogCompiler::transform+0x293f6) [0x7ff6ee567da6]
+[7] (Verific::VeriVisitor::Visit+0x63) [0x7ffdd55d4b03]
+[8] (ISIMC::VlogCompiler::transform+0x4651d) [0x7ff6ee584ecd]
+[9] (Verific::VeriVisitor::Visit+0x58) [0x7ffdd55d4238]
+[10] (ISIMC::VlogCompiler::transform+0x4426a) [0x7ff6ee582c1a]
+[11] (Verific::VeriVisitor::TraverseArray+0x43) [0x7ffdd55d0db3]
+[12] (Verific::VeriVisitor::Visit+0x70) [0x7ffdd55d4fb0]
+[13] (ISIMC::VlogCompiler::transform+0x48c81) [0x7ff6ee587631]
+[14] (Verific::VeriVisitor::Visit+0x7e) [0x7ffdd55d1dee]
+[15] (ISIMC::VlogCompiler::transform+0x327dd) [0x7ff6ee57118d]
+[16] (Verific::VeriVisitor::TraverseArray+0x43) [0x7ffdd55d0db3]
+[17] (Verific::VeriVisitor::Visit+0x70) [0x7ffdd55d4fb0]
+[18] (ISIMC::VlogCompiler::transform+0x48c81) [0x7ff6ee587631]
+[19] (Verific::VeriVisitor::Visit+0x63) [0x7ffdd55d29d3]
+[20] (ISIMC::VlogCompiler::transform+0x39558) [0x7ff6ee577f08]
+[21] (Verific::VeriVisitor::Visit+0x48) [0x7ffdd55d0f58]
+[22] (ISIMC::VlogCompiler::transform+0x28c96) [0x7ff6ee567646]
+[23] (Verific::VeriVisitor::TraverseArray+0x43) [0x7ffdd55d0db3]
+[24] (Verific::VeriVisitor::Visit+0x78) [0x7ffdd55d3c98]
+[25] (ISIMC::VlogCompiler::transform+0x3fd3d) [0x7ff6ee57e6ed]
+[26] (ISIMC::VlogCompiler::transform+0x134e4) [0x7ff6ee551e94]
+[27] (ISIMC::VlogCompiler::transform+0x40a52) [0x7ff6ee57f402]
+[28] (Verific::VeriVisitor::TraverseArray+0x43) [0x7ffdd55d0db3]
+[29] (Verific::VeriVisitor::Visit+0x78) [0x7ffdd55d3c98]
+[30] (ISIMC::VlogCompiler::transform+0x3fd3d) [0x7ff6ee57e6ed]
+[31] (ISIMC::VlogCompiler::transform+0x134e4) [0x7ff6ee551e94]
+[32] (ISIMC::VlogCompiler::transform+0x40a52) [0x7ff6ee57f402]
+[33] (Verific::VeriVisitor::TraverseArray+0x43) [0x7ffdd55d0db3]
+[34] (Verific::VeriVisitor::Visit+0x78) [0x7ffdd55d3c98]
+[35] (ISIMC::VlogCompiler::transform+0x3fd3d) [0x7ff6ee57e6ed]
+[36] (ISIMC::VlogCompiler::transform+0x134e4) [0x7ff6ee551e94]
+[37] (ISIMC::VlogCompiler::transform+0x40a52) [0x7ff6ee57f402]
+[38] (Verific::VeriVisitor::TraverseArray+0x43) [0x7ffdd55d0db3]
+[39] (Verific::VeriVisitor::Visit+0x78) [0x7ffdd55d3c98]
+[40] (ISIMC::VlogCompiler::transform+0x3fd3d) [0x7ff6ee57e6ed]
+[41] (ISIMC::VlogCompiler::transform+0x134e4) [0x7ff6ee551e94]
+[42] (ISIMC::VlogCompiler::transform+0x118) [0x7ff6ee53eac8]
+[43] (XSIM::OutputFileNames::operator=+0xd60c) [0x7ff6ee4189dc]
+[44] (boost::serialization::singleton_module::unlock+0x4095) [0x7ff6ee42e265]
+[45] (boost::serialization::singleton_module::unlock+0x1ffe) [0x7ff6ee42c1ce]
+[46] (boost::archive::detail::iserializer<boost::archive::binary_iarchive,ModuleSerialization>::load_object_data+0x16850ec) [0x7ff6f01263dc]
+[47] (BaseThreadInitThunk+0x17) [0x7ffea884dda7]
+
+Done

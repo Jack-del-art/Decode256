@@ -1,0 +1,44 @@
+#-----------------------------------------------------------
+# xsim v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Sep 28 16:50:43 2026
+# Process ID: 24676
+# Current directory: <LOCAL_WORKSPACE>/d11_256_patch/results
+# Command line: xsim.exe -log 4x64.log -mode tcl -source {xsim.dir/tb_decode256_msweep_4x64_test/xsim_script.tcl}
+# Log file: <LOCAL_WORKSPACE>/d11_256_patch/results/4x64.log
+# Journal file: <LOCAL_WORKSPACE>/d11_256_patch/results\xsim.jou
+# Running On        :DESKTOP-E3D5EO4
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :12th Gen Intel(R) Core(TM) i7-12700K
+# CPU Frequency     :3610 MHz
+# CPU Physical cores:12
+# CPU Logical cores :20
+# Host memory       :68448 MB
+# Swap memory       :4294 MB
+# Total Virtual     :72743 MB
+# Available Virtual :45954 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_decode256_msweep_4x64_test/xsim_script.tcl
+# xsim {tb_decode256_msweep_4x64_test} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=1 K=256 N=512 row_tiles=1 col_tiles=8 tiles=8 cycles=2134 useful_results=512 emitted_results=512 pe_slots=2048 useful_macs=131072 mac_per_cycle=61.420806 spatial_utilization=0.250000000 end_to_end_utilization=0.239925000 spatial_utilization_ppm=250000 end_to_end_utilization_ppm=239925 a_fp16_words=2048 b_fp16_words=131072 input_fp16_words=133120 avg_a_fp16_per_cycle=0.959700 avg_b_fp16_per_cycle=61.420806 avg_input_fp16_per_cycle=62.380506
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=2 K=256 N=512 row_tiles=1 col_tiles=8 tiles=8 cycles=2135 useful_results=1024 emitted_results=1024 pe_slots=2048 useful_macs=262144 mac_per_cycle=122.784075 spatial_utilization=0.500000000 end_to_end_utilization=0.479625000 spatial_utilization_ppm=500000 end_to_end_utilization_ppm=479625 a_fp16_words=4096 b_fp16_words=131072 input_fp16_words=135168 avg_a_fp16_per_cycle=1.918501 avg_b_fp16_per_cycle=61.392037 avg_input_fp16_per_cycle=63.310539
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=4 K=256 N=512 row_tiles=1 col_tiles=8 tiles=8 cycles=2137 useful_results=2048 emitted_results=2048 pe_slots=2048 useful_macs=524288 mac_per_cycle=245.338325 spatial_utilization=1.000000000 end_to_end_utilization=0.958352000 spatial_utilization_ppm=1000000 end_to_end_utilization_ppm=958352 a_fp16_words=8192 b_fp16_words=131072 input_fp16_words=139264 avg_a_fp16_per_cycle=3.833411 avg_b_fp16_per_cycle=61.334581 avg_input_fp16_per_cycle=65.167993
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=8 K=256 N=512 row_tiles=2 col_tiles=8 tiles=16 cycles=4185 useful_results=4096 emitted_results=4096 pe_slots=4096 useful_macs=1048576 mac_per_cycle=250.555795 spatial_utilization=1.000000000 end_to_end_utilization=0.978733000 spatial_utilization_ppm=1000000 end_to_end_utilization_ppm=978733 a_fp16_words=16384 b_fp16_words=262144 input_fp16_words=278528 avg_a_fp16_per_cycle=3.914934 avg_b_fp16_per_cycle=62.638949 avg_input_fp16_per_cycle=66.553883
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=16 K=256 N=512 row_tiles=4 col_tiles=8 tiles=32 cycles=8281 useful_results=8192 emitted_results=8192 pe_slots=8192 useful_macs=2097152 mac_per_cycle=253.248641 spatial_utilization=1.000000000 end_to_end_utilization=0.989252000 spatial_utilization_ppm=1000000 end_to_end_utilization_ppm=989252 a_fp16_words=32768 b_fp16_words=524288 input_fp16_words=557056 avg_a_fp16_per_cycle=3.957010 avg_b_fp16_per_cycle=63.312160 avg_input_fp16_per_cycle=67.269170
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=32 K=256 N=512 row_tiles=8 col_tiles=8 tiles=64 cycles=16473 useful_results=16384 emitted_results=16384 pe_slots=16384 useful_macs=4194304 mac_per_cycle=254.616888 spatial_utilization=1.000000000 end_to_end_utilization=0.994597000 spatial_utilization_ppm=1000000 end_to_end_utilization_ppm=994597 a_fp16_words=65536 b_fp16_words=1048576 input_fp16_words=1114112 avg_a_fp16_per_cycle=3.978389 avg_b_fp16_per_cycle=63.654222 avg_input_fp16_per_cycle=67.632611
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=64 K=256 N=512 row_tiles=16 col_tiles=8 tiles=128 cycles=32857 useful_results=32768 emitted_results=32768 pe_slots=32768 useful_macs=8388608 mac_per_cycle=255.306571 spatial_utilization=1.000000000 end_to_end_utilization=0.997291000 spatial_utilization_ppm=1000000 end_to_end_utilization_ppm=997291 a_fp16_words=131072 b_fp16_words=2097152 input_fp16_words=2228224 avg_a_fp16_per_cycle=3.989165 avg_b_fp16_per_cycle=63.826643 avg_input_fp16_per_cycle=67.815808
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=128 K=256 N=512 row_tiles=32 col_tiles=8 tiles=256 cycles=65625 useful_results=65536 emitted_results=65536 pe_slots=65536 useful_macs=16777216 mac_per_cycle=255.652815 spatial_utilization=1.000000000 end_to_end_utilization=0.998643000 spatial_utilization_ppm=1000000 end_to_end_utilization_ppm=998643 a_fp16_words=262144 b_fp16_words=4194304 input_fp16_words=4456448 avg_a_fp16_per_cycle=3.994575 avg_b_fp16_per_cycle=63.913204 avg_input_fp16_per_cycle=67.907779
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=256 K=256 N=512 row_tiles=64 col_tiles=8 tiles=512 cycles=131161 useful_results=131072 emitted_results=131072 pe_slots=131072 useful_macs=33554432 mac_per_cycle=255.826290 spatial_utilization=1.000000000 end_to_end_utilization=0.999321000 spatial_utilization_ppm=1000000 end_to_end_utilization_ppm=999321 a_fp16_words=524288 b_fp16_words=8388608 input_fp16_words=8912896 avg_a_fp16_per_cycle=3.997286 avg_b_fp16_per_cycle=63.956572 avg_input_fp16_per_cycle=67.953858
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=512 K=256 N=512 row_tiles=128 col_tiles=8 tiles=1024 cycles=262233 useful_results=262144 emitted_results=262144 pe_slots=262144 useful_macs=67108864 mac_per_cycle=255.913115 spatial_utilization=1.000000000 end_to_end_utilization=0.999660000 spatial_utilization_ppm=1000000 end_to_end_utilization_ppm=999660 a_fp16_words=1048576 b_fp16_words=16777216 input_fp16_words=17825792 avg_a_fp16_per_cycle=3.998642 avg_b_fp16_per_cycle=63.978279 avg_input_fp16_per_cycle=67.976921
+M_METRIC shape=4x64 ROWS=4 COLS=64 M=1024 K=256 N=512 row_tiles=256 col_tiles=8 tiles=2048 cycles=524377 useful_results=524288 emitted_results=524288 pe_slots=524288 useful_macs=134217728 mac_per_cycle=255.956550 spatial_utilization=1.000000000 end_to_end_utilization=0.999830000 spatial_utilization_ppm=1000000 end_to_end_utilization_ppm=999830 a_fp16_words=2097152 b_fp16_words=33554432 input_fp16_words=35651584 avg_a_fp16_per_cycle=3.999321 avg_b_fp16_per_cycle=63.989138 avg_input_fp16_per_cycle=67.988459
+PASS: Decode256 M sweep shape=4x64 K=256 N=512 cases=11
+$finish called at time : 10516855 ns : File "<LOCAL_WORKSPACE>/d11_256_patch/tb_decode256_m_sweep.sv" Line 147
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:03:36 . Memory (MB): peak = 251.426 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 31040 KB (Peak: 31040 KB), Simulation CPU Usage: 214483 ms
+INFO: [Common 17-206] Exiting xsim at Mon Sep 28 16:54:21 2026...

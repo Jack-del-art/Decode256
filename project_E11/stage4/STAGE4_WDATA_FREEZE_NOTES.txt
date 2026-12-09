@@ -1,0 +1,32 @@
+Decode256 Stage 4 | M=1, N=512, K=256
+Five 256-PE shapes; WDATA=32,40,64,128,256,unlimited. A+B share one
+512-FP16-word FIFO with a common wave-order policy (A before B, then
+ascending B column). The bandwidth cap applies at external ingress.
+
+On Windows XSim 2024.1, 30/30 formal test points passed. The five unlimited
+latencies exactly match Stage 3: 790, 1174, 2134, 4150 and 8230 cycles.
+The adjacent Stage 3 SHA256 sidecar identifies the frozen RTL dependency.
+
+The operator posted the following server completion lines in the project
+conversation after running run_wdata_cross_sim.sh on [host redacted]:
+  PASS: 6 exact pilot cross-simulator rows
+  PASS: 30 exact formal cross-simulator rows
+  exit_code=0
+These lines are a transcript excerpt. Preserve the server's original logs,
+per-shape simulation output, and tool version in the Verilator evidence
+companion archive. The comparison checks the logged metrics field by field
+and requires each simulator's 512-result FP32 scoreboard to pass.
+
+Bandwidth sensitivity
+At 32 words/cycle, all five points pass and the three widest arrays finish
+within 48 cycles (4150, 4166, 4198). 1x256 spends 3360 cycles waiting for
+input and delivers 1.98x speedup over 16x16. At 256 words/cycle it has no
+input stalls and delivers 10.42x speedup. 16x16 stays at 8230 cycles across
+all six settings; 8x32 stalls only at 32. The first tested finite settings
+with zero stalls are 256, 256, 128, 40 and 32 words/cycle, respectively.
+At WDATA=256 the 1x256 ingress peak is 256 words per external cycle, while
+its boundary peak reaches 257 words per DUT cycle using prefetched data.
+
+Scope: an idealized simulation backpressure model pauses the entire DUT
+clock while the ingress FIFO continues filling. It models neither measured
+physical memory bandwidth nor a synthesizable bandwidth controller.

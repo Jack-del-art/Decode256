@@ -1,0 +1,84 @@
+# Vivado generated state
+**/.Xil/
+**/*.cache/
+**/*.gen/
+**/*.hw/
+**/*.ip_user_files/
+**/*.runs/
+**/*.sim/
+**/xsim.dir/
+**/*.jou
+**/*.pb
+**/*.str
+*.wdb
+/xvlog.log
+/xelab.log
+/project_E11/build/
+/project_E11/stage6/work/
+/project_E11/stage6_popcount/work/
+/project_E11/stage6_popcount_4t/work/
+
+# Keep only the reproducible E11 XPR from its generated project directory.
+/project_E11/vivado/*
+!/project_E11/vivado/project_E11.xpr
+
+# Package/dependency caches
+**/node_modules/
+**/__pycache__/
+*.pyc
+
+# Local credentials and environment overrides.
+**/.env
+**/.env.local
+**/.env.*.local
+**/id_rsa
+**/id_ed25519
+*.pfx
+*.p12
+
+# Large implementation artifacts belong in offline archives or Releases,
+# never in ordinary Git history.
+*.odb
+*.dcp
+*.bit
+*.gds
+*.def
+*.spef
+*.tar.gz
+
+# Local duplicate/bundle files whose unpacked contents are retained.
+/project_C11.xpr
+/N1024K256.zip
+/d11_256_patch.zip
+
+# Duplicate artifact-rendering output; the canonical workbook and previews are
+# retained one directory above.
+/outputs/decode256_final/outputs/
+/outputs/decode256_final/inspection.txt
+*.xlsx.inspect.ndjson
+/project_E11/results/stage2_n_sweep_analysis_20261119/Decode256_E11_N_Sweep_Publication_Package_20261119.zip
+/project_E11/results/stage2_n_sweep_analysis_20261119/previews/Summary_reopened.png
+
+# Local compiler/simulator transcripts with machine-specific paths. Formal raw
+# evidence is indexed in ARTIFACTS.md. Keep result tables and PASS summaries.
+/project_C11/stage5/c11_prefill16_xsim_*/*.log
+/project_C11/stage5/c11_prefill16_recheck_*/*.log
+/project_E11/stage4/formal_xsim_20261121/*.log
+/project_E11/stage4/pilot_xsim_20261120/*.log
+/project_E11/stage5/formal_k16_new_xsim*/*.log
+/project_E11/stage5/m16_n512_k16_xsim_*/*.log
+/project_E11/stage5/m16_n16_k16_e11_1x256_xsim/*.log
+/project_E11/stage5/m1_n*_verilator_20261123/sim_*.log
+/project_E11/stage5/stage5b_pilot_xsim/*.log
+/project_E11/stage5/stage5b_wdata32_xsim_20261124/*.log
+/project_E11/stage5/stage5c_k64_xsim_20261124/*.log
+/project_E11/stage6_popcount/counter_only.log
+/project_E11/stage6_popcount/validation*/xvlog*.log
+/project_E11/stage6_popcount/validation_single_top/sim_*.log
+/project_E11/stage6_popcount_4t/validation/xvlog*.log
+/project_E11/stage6_popcount_4t/validation/sim_*.log
+
+# Generated output of portable reconstruction and simulator runs.
+/build/
+**/obj_dir/
+~$*.docx

@@ -1,0 +1,26 @@
+Decode256 Stage 5B bandwidth pilot freeze
+
+18 PASS points at M={1,4}, N=256 and K=16 for C11 Prefill 16x16,
+E11 Decode 16x16 and E11 Decode 1x256. The WDATA=32 group is the only
+new simulation group. Unlimited and WDATA=16 reuse their original XSim
+2024.1 logs. The unlimited passes reproduce the frozen Stage 5 baseline.
+
+The results CSV cites one raw simulator log per row. Paths in its source
+column are relative to project_E11/stage5. Original unlimited/16 testbench
+files copied from the XSim scratch run are under source_versions. The
+regular project paths contain the 32-word test inputs and runner. Use
+-Bandwidth32Only for the six new points. Both use the same vectors,
+stage-4-derived FIFO grant logic, 512-word capacity and no cross-tile cache.
+
+E11 RTL is from the Stage 3 frozen archive. C11 RTL and the comparison CSV
+are from the Stage 5 unlimited frozen archive. Both archive SHA256
+sidecars are in dependencies. Their raw RTL and result archives stay in
+their existing Stage 3 and Stage 5 directories.
+
+The C11 adapter packs an entire tile and supplies padding locally. The E11
+adapter uses an idealized whole-DUT pause for incomplete input waves.
+Input waits use the adapter-specific definitions in the CSV. Start and end
+cycles are counted inclusively on the common external clock. Boundary
+traffic includes C11 padding, while external model traffic charges repeated
+effective inputs at delivery. It does not measure physical DRAM traffic
+or imply a synthesizable limiter.

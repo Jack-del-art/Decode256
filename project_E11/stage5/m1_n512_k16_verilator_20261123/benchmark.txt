@@ -1,0 +1,6 @@
+C11_WIDE_METRIC shape=16x16 M=1 N=512 K=16 launched=32 done=32 ii=16 array_useful_cycles=548 array_all_cycles=563 array_done_cycles=564 a_words=8192 b_words=8192 padding_a_words=7680 array_ab_peak=32 useful_results=512 emitted_results=8192
+PASS: Stage 5 C11 16x16 M1 N512 K16
+E11_WIDE_METRIC shape=16x16 M=1 N=512 K=16 launched=32 done=32 ii=16 array_useful_cycles=548 array_all_cycles=548 array_done_cycles=549 a_words=512 b_words=8192 padding_a_words=0 array_ab_peak=17 useful_results=512 emitted_results=512
+PASS: Stage 5 E11 16x16 M1 N512 K16
+E11_WIDE_METRIC shape=1x256 M=1 N=512 K=16 launched=2 done=2 ii=256 array_useful_cycles=548 array_all_cycles=548 array_done_cycles=549 a_words=32 b_words=8192 padding_a_words=0 array_ab_peak=17 useful_results=512 emitted_results=512
+PASS: Stage 5 E11 1x256 M1 N512 K16

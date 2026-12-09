@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1040" viewBox="0 0 1500 1040" role="img" aria-labelledby="figure-title figure-description">
+<title id="figure-title">Decode256 WDATA sweep</title>
+<desc id="figure-description">Latency, bandwidth stalls, speedup, and mean external ingress for five array shapes at six bandwidth settings.</desc>
+<rect width="1500" height="1040" fill="white"/>
+<text x="65" y="43" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="39" fill="#263649">Decode256 · WDATA sweep</text>
+<text x="65" y="86" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="23" fill="#263649">M=1, N=512, K=256  |  256 PEs  |  512-word FIFO  |  Windows XSim 2024.1</text>
+<polyline points="67,125 104,125" fill="none" stroke="#1260a3" stroke-width="2.5"/>
+<text x="85" y="125" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="113" y="125" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#263649">1×256</text>
+<polyline points="227,125 264,125" fill="none" stroke="#c45717" stroke-width="2.5" stroke-dasharray="9 4"/>
+<text x="245" y="125" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="273" y="125" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#263649">2×128</text>
+<polyline points="387,125 424,125" fill="none" stroke="#14755e" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text x="405" y="125" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="433" y="125" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#263649">4×64</text>
+<polyline points="547,125 584,125" fill="none" stroke="#8a4699" stroke-width="2.5" stroke-dasharray="11 4 3 4"/>
+<text x="565" y="125" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="593" y="125" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#263649">8×32</text>
+<polyline points="707,125 744,125" fill="none" stroke="#5f6471" stroke-width="2.5" stroke-dasharray="2 4"/>
+<text x="725" y="125" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="753" y="125" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="21" fill="#263649">16×16</text>
+<text x="98" y="180" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="25" fill="#263649">End-to-end latency (cycles)</text>
+<polyline points="98,494 705,494" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="494" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">0</text>
+<polyline points="98,436.8 705,436.8" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="436.8" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">2000</text>
+<polyline points="98,379.6 705,379.6" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="379.6" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">4000</text>
+<polyline points="98,322.4 705,322.4" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="322.4" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">6000</text>
+<polyline points="98,265.2 705,265.2" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="265.2" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">8000</text>
+<polyline points="98,208 705,208" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="208" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">10000</text>
+<polyline points="98,208 98,494 705,494" fill="none" stroke="#8290a0" stroke-width="1"/>
+<polyline points="626,208 626,494" fill="none" stroke="#a2afbd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="114" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">32</text>
+<text x="228" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">40</text>
+<text x="342" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">64</text>
+<text x="456" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">128</text>
+<text x="570" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">256</text>
+<text x="684" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">unlimited</text>
+<text x="401.5" y="549" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263649">WDATA setting (FP16 words/cycle; categorical)</text>
+<polyline points="114,375.31 228,398.5332 342,432.9676 456,460.4236 570,471.406" fill="none" stroke="#1260a3" stroke-width="2.5"/>
+<text x="114" y="375.31" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="228" y="398.5332" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="342" y="432.9676" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="456" y="460.4236" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="570" y="471.406" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="684" y="471.406" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<polyline points="114,374.8524 228,398.1614 342,432.73879999999997 456,460.3092 570,460.4236" fill="none" stroke="#c45717" stroke-width="2.5" stroke-dasharray="9 4"/>
+<text x="114" y="374.8524" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="228" y="398.1614" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="342" y="432.73879999999997" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="456" y="460.3092" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="570" y="460.4236" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="684" y="460.4236" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<polyline points="114,373.9372 228,397.4178 342,432.2812 456,432.9676 570,432.9676" fill="none" stroke="#14755e" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text x="114" y="373.9372" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="228" y="397.4178" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="342" y="432.2812" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="456" y="432.9676" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="570" y="432.9676" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="684" y="432.9676" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<polyline points="114,372.1068 228,375.31 342,375.31 456,375.31 570,375.31" fill="none" stroke="#8a4699" stroke-width="2.5" stroke-dasharray="11 4 3 4"/>
+<text x="114" y="372.1068" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="228" y="375.31" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="342" y="375.31" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="456" y="375.31" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="570" y="375.31" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="684" y="375.31" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<polyline points="114,258.622 228,258.622 342,258.622 456,258.622 570,258.622" fill="none" stroke="#5f6471" stroke-width="2.5" stroke-dasharray="2 4"/>
+<text x="114" y="258.622" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="228" y="258.622" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="342" y="258.622" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="456" y="258.622" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="570" y="258.622" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="684" y="258.622" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="828" y="180" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="25" fill="#263649">Bandwidth stalls (cycles)</text>
+<polyline points="828,494 1435,494" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="494" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">0</text>
+<polyline points="828,422.5 1435,422.5" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="422.5" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">1000</text>
+<polyline points="828,351 1435,351" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="351" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">2000</text>
+<polyline points="828,279.5 1435,279.5" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="279.5" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">3000</text>
+<polyline points="828,208 1435,208" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="208" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">4000</text>
+<polyline points="828,208 828,494 1435,494" fill="none" stroke="#8290a0" stroke-width="1"/>
+<polyline points="1356,208 1356,494" fill="none" stroke="#a2afbd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="844" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">32</text>
+<text x="958" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">40</text>
+<text x="1072" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">64</text>
+<text x="1186" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">128</text>
+<text x="1300" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">256</text>
+<text x="1414" y="517" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">unlimited</text>
+<text x="1131.5" y="549" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263649">WDATA setting (FP16 words/cycle; categorical)</text>
+<polyline points="844,253.76000000000002 958,311.818 1072,397.904 1186,466.544 1300,494" fill="none" stroke="#1260a3" stroke-width="2.5"/>
+<text x="844" y="253.76000000000002" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="958" y="311.818" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="1072" y="397.904" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="1186" y="466.544" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="1300" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="1414" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<polyline points="844,280.072 958,338.34450000000004 1072,424.788 1186,493.714 1300,494" fill="none" stroke="#c45717" stroke-width="2.5" stroke-dasharray="9 4"/>
+<text x="844" y="280.072" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="958" y="338.34450000000004" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="1072" y="424.788" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="1186" y="493.714" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="1300" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="1414" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<polyline points="844,346.424 958,405.1255 1072,492.284 1186,494 1300,494" fill="none" stroke="#14755e" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text x="844" y="346.424" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="958" y="405.1255" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="1072" y="492.284" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="1186" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="1300" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="1414" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<polyline points="844,485.992 958,494 1072,494 1186,494 1300,494" fill="none" stroke="#8a4699" stroke-width="2.5" stroke-dasharray="11 4 3 4"/>
+<text x="844" y="485.992" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="958" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="1072" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="1186" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="1300" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="1414" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<polyline points="844,494 958,494 1072,494 1186,494 1300,494" fill="none" stroke="#5f6471" stroke-width="2.5" stroke-dasharray="2 4"/>
+<text x="844" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="958" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="1072" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="1186" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="1300" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="1414" y="494" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="98" y="586" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="25" fill="#263649">Speedup vs. 16×16 (×)</text>
+<polyline points="98,900 705,900" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="900" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">0</text>
+<polyline points="98,852.3333333333334 705,852.3333333333334" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="852.3333333333334" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">2</text>
+<polyline points="98,804.6666666666666 705,804.6666666666666" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="804.6666666666666" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">4</text>
+<polyline points="98,757 705,757" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="757" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">6</text>
+<polyline points="98,709.3333333333334 705,709.3333333333334" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="709.3333333333334" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">8</text>
+<polyline points="98,661.6666666666666 705,661.6666666666666" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="661.6666666666666" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">10</text>
+<polyline points="98,614 705,614" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="87" y="614" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">12</text>
+<polyline points="98,614 98,900 705,900" fill="none" stroke="#8290a0" stroke-width="1"/>
+<polyline points="626,614 626,900" fill="none" stroke="#a2afbd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="114" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">32</text>
+<text x="228" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">40</text>
+<text x="342" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">64</text>
+<text x="456" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">128</text>
+<text x="570" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">256</text>
+<text x="684" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">unlimited</text>
+<text x="401.5" y="955" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263649">WDATA setting (FP16 words/cycle; categorical)</text>
+<polyline points="114,852.7353413654619 228,841.2377671260235 342,808.0841924398626 456,732.9230550823396 570,651.710970464135" fill="none" stroke="#1260a3" stroke-width="2.5"/>
+<text x="114" y="852.7353413654619" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="228" y="841.2377671260235" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="342" y="808.0841924398626" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="456" y="732.9230550823396" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="570" y="651.710970464135" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="684" y="651.710970464135" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<polyline points="114,852.9168666986718 228,841.4657316224012 342,808.4274821039527 456,733.4903791737408 570,732.9230550823396" fill="none" stroke="#c45717" stroke-width="2.5" stroke-dasharray="9 4"/>
+<text x="114" y="852.9168666986718" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="228" y="841.4657316224012" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="342" y="808.4274821039527" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="456" y="733.4903791737408" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="570" y="732.9230550823396" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="684" y="732.9230550823396" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<polyline points="114,853.275766237891 228,841.9163952225841 342,809.1064257028113 456,808.0841924398626 570,808.0841924398626" fill="none" stroke="#14755e" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text x="114" y="853.275766237891" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="228" y="841.9163952225841" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="342" y="809.1064257028113" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="456" y="808.0841924398626" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="570" y="808.0841924398626" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="684" y="808.0841924398626" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<polyline points="114,853.9773971531363 228,852.7353413654619 342,852.7353413654619 456,852.7353413654619 570,852.7353413654619" fill="none" stroke="#8a4699" stroke-width="2.5" stroke-dasharray="11 4 3 4"/>
+<text x="114" y="853.9773971531363" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="228" y="852.7353413654619" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="342" y="852.7353413654619" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="456" y="852.7353413654619" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="570" y="852.7353413654619" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="684" y="852.7353413654619" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<polyline points="114,876.1666666666666 228,876.1666666666666 342,876.1666666666666 456,876.1666666666666 570,876.1666666666666" fill="none" stroke="#5f6471" stroke-width="2.5" stroke-dasharray="2 4"/>
+<text x="114" y="876.1666666666666" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="228" y="876.1666666666666" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="342" y="876.1666666666666" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="456" y="876.1666666666666" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="570" y="876.1666666666666" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="684" y="876.1666666666666" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="828" y="586" dominant-baseline="central" text-anchor="start" font-family="Arial, sans-serif" font-size="25" fill="#263649">Mean external ingress (FP16 words/cycle)</text>
+<polyline points="828,900 1435,900" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="900" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">0</text>
+<polyline points="828,842.8 1435,842.8" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="842.8" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">40</text>
+<polyline points="828,785.6 1435,785.6" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="785.6" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">80</text>
+<polyline points="828,728.4 1435,728.4" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="728.4" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">120</text>
+<polyline points="828,671.2 1435,671.2" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="671.2" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">160</text>
+<polyline points="828,614 1435,614" fill="none" stroke="#dde4ec" stroke-width="1"/>
+<text x="817" y="614" dominant-baseline="central" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#263649">200</text>
+<polyline points="828,614 828,900 1435,900" fill="none" stroke="#8290a0" stroke-width="1"/>
+<polyline points="1356,614 1356,900" fill="none" stroke="#a2afbd" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="844" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">32</text>
+<text x="958" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">40</text>
+<text x="1072" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">64</text>
+<text x="1186" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">128</text>
+<text x="1300" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">256</text>
+<text x="1414" y="923" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263649">unlimited</text>
+<text x="1131.5" y="955" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263649">WDATA setting (FP16 words/cycle; categorical)</text>
+<polyline points="844,854.6590072289157 958,843.6293828639904 1072,811.8251546391753 1186,739.723066439523 1300,661.8163037974683" fill="none" stroke="#1260a3" stroke-width="2.5"/>
+<text x="844" y="854.6590072289157" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="958" y="843.6293828639904" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="1072" y="811.8251546391753" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="1186" y="739.723066439523" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="1300" y="661.8163037974683" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<text x="1414" y="661.8163037974683" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#1260a3">●</text>
+<polyline points="844,854.6573979836774 958,843.6295792300806 1072,811.8126610644258 1186,739.6457724957555 1300,739.0994207836457" fill="none" stroke="#c45717" stroke-width="2.5" stroke-dasharray="9 4"/>
+<text x="844" y="854.6573979836774" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="958" y="843.6295792300806" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="1072" y="811.8126610644258" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="1186" y="739.6457724957555" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="1300" y="739.0994207836457" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<text x="1414" y="739.0994207836457" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#c45717">■</text>
+<polyline points="844,854.654216293473 958,843.6299674267101 1072,811.7879518072289 1186,810.7958762886598 1300,810.7958762886598" fill="none" stroke="#14755e" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text x="844" y="854.654216293473" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="958" y="843.6299674267101" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="1072" y="811.7879518072289" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="1186" y="810.7958762886598" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="1300" y="810.7958762886598" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<text x="1414" y="810.7958762886598" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#14755e">▲</text>
+<polyline points="844,854.647996245894 958,853.4240385542168 1072,853.4240385542168 1186,853.4240385542168 1300,853.4240385542168" fill="none" stroke="#8a4699" stroke-width="2.5" stroke-dasharray="11 4 3 4"/>
+<text x="844" y="854.647996245894" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="958" y="853.4240385542168" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="1072" y="853.4240385542168" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="1186" y="853.4240385542168" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="1300" y="853.4240385542168" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<text x="1414" y="853.4240385542168" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#8a4699">◆</text>
+<polyline points="844,875.8022454434994 958,875.8022454434994 1072,875.8022454434994 1186,875.8022454434994 1300,875.8022454434994" fill="none" stroke="#5f6471" stroke-width="2.5" stroke-dasharray="2 4"/>
+<text x="844" y="875.8022454434994" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="958" y="875.8022454434994" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="1072" y="875.8022454434994" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="1186" y="875.8022454434994" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="1300" y="875.8022454434994" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+<text x="1414" y="875.8022454434994" dominant-baseline="central" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#5f6471">✚</text>
+</svg>

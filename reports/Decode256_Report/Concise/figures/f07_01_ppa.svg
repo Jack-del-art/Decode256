@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="600" viewBox="0 0 1500 600" font-family="Microsoft YaHei, sans-serif" shape-rendering="geometricPrecision" text-rendering="optimizeLegibility"><rect x="0" y="0" width="1500" height="600" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="330" y="34" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="700" fill="#1d2935">标准单元面积（工具尺度 ×10^3）</text>
+<text x="930" y="34" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="700" fill="#1d2935">详细布线长度（工具尺度 ×10^6）</text>
+<text x="297" y="94" text-anchor="end" dominant-baseline="middle" font-size="28" font-weight="700" fill="#1d2935">D11 1×256</text>
+<rect x="330" y="80" width="378.58485" height="27" fill="#166491" stroke="none" stroke-width="0"/>
+<text x="759" y="94" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">360.56</text>
+<rect x="930" y="80" width="402.09925411764704" height="27" fill="#166491" stroke="none" stroke-width="0"/>
+<text x="1359" y="94" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">16.28</text>
+<text x="297" y="158" text-anchor="end" dominant-baseline="middle" font-size="28" font-weight="700" fill="#1d2935">D11 2×128</text>
+<rect x="330" y="144" width="377.8278" height="27" fill="#166491" stroke="none" stroke-width="0"/>
+<text x="759" y="158" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">359.84</text>
+<rect x="930" y="144" width="376.0168341176471" height="27" fill="#166491" stroke="none" stroke-width="0"/>
+<text x="1359" y="158" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">15.22</text>
+<text x="297" y="222" text-anchor="end" dominant-baseline="middle" font-size="28" font-weight="700" fill="#1d2935">D11 4×64</text>
+<rect x="330" y="208" width="377.48865" height="27" fill="#166491" stroke="none" stroke-width="0"/>
+<text x="759" y="222" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">359.51</text>
+<rect x="930" y="208" width="363.23576470588233" height="27" fill="#166491" stroke="none" stroke-width="0"/>
+<text x="1359" y="222" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">14.70</text>
+<text x="297" y="286" text-anchor="end" dominant-baseline="middle" font-size="28" font-weight="700" fill="#1d2935">D11 8×32</text>
+<rect x="330" y="272" width="377.25975" height="27" fill="#166491" stroke="none" stroke-width="0"/>
+<text x="759" y="286" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">359.30</text>
+<rect x="930" y="272" width="342.6338752941177" height="27" fill="#166491" stroke="none" stroke-width="0"/>
+<text x="1359" y="286" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">13.87</text>
+<text x="297" y="350" text-anchor="end" dominant-baseline="middle" font-size="28" font-weight="700" fill="#1d2935">D11 16×16</text>
+<rect x="330" y="336" width="377.95275" height="27" fill="#166491" stroke="none" stroke-width="0"/>
+<text x="759" y="350" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">359.95</text>
+<rect x="930" y="336" width="342.8092376470588" height="27" fill="#166491" stroke="none" stroke-width="0"/>
+<text x="1359" y="350" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">13.88</text>
+<text x="297" y="414" text-anchor="end" dominant-baseline="middle" font-size="28" font-weight="700" fill="#1d2935">E11 16×16</text>
+<rect x="330" y="400" width="378.05145" height="27" fill="#008472" stroke="none" stroke-width="0"/>
+<text x="759" y="414" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">360.05</text>
+<rect x="930" y="400" width="342.92204470588234" height="27" fill="#008472" stroke="none" stroke-width="0"/>
+<text x="1359" y="414" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">13.88</text>
+<text x="297" y="478" text-anchor="end" dominant-baseline="middle" font-size="28" font-weight="700" fill="#1d2935">E11 1×256</text>
+<rect x="330" y="464" width="379.533" height="27" fill="#008472" stroke="none" stroke-width="0"/>
+<text x="759" y="478" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">361.46</text>
+<rect x="930" y="464" width="401.1988976470588" height="27" fill="#008472" stroke="none" stroke-width="0"/>
+<text x="1359" y="478" text-anchor="start" dominant-baseline="middle" font-size="27" font-weight="400" fill="#1d2935">16.24</text>
+<text x="750" y="567" text-anchor="middle" dominant-baseline="middle" font-size="24" font-weight="400" fill="#1d2935">ASAP7 TC，3000 ps。数值保留原始报告尺度</text></svg>

@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# xsim v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Sep 28 16:54:50 2026
+# Process ID: 27260
+# Current directory: <LOCAL_WORKSPACE>/d11_256_patch/results
+# Command line: xsim.exe -log tb_decode256_partial_rows_16x16.log -mode tcl -source {xsim.dir/tb_decode256_partial_rows_16x16_test/xsim_script.tcl}
+# Log file: <LOCAL_WORKSPACE>/d11_256_patch/results/tb_decode256_partial_rows_16x16.log
+# Journal file: <LOCAL_WORKSPACE>/d11_256_patch/results\xsim.jou
+# Running On        :DESKTOP-E3D5EO4
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :12th Gen Intel(R) Core(TM) i7-12700K
+# CPU Frequency     :3610 MHz
+# CPU Physical cores:12
+# CPU Logical cores :20
+# Host memory       :68448 MB
+# Swap memory       :4294 MB
+# Total Virtual     :72743 MB
+# Available Virtual :46648 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_decode256_partial_rows_16x16_test/xsim_script.tcl
+# xsim {tb_decode256_partial_rows_16x16_test} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+M_METRIC shape=16x16 ROWS=16 COLS=16 M=1 K=256 N=512 row_tiles=1 col_tiles=32 tiles=32 cycles=8230 useful_results=512 emitted_results=512 pe_slots=8192 useful_macs=131072 mac_per_cycle=15.926124 spatial_utilization=0.062500000 end_to_end_utilization=0.062211000 spatial_utilization_ppm=62500 end_to_end_utilization_ppm=62211 a_fp16_words=8192 b_fp16_words=131072 input_fp16_words=139264 avg_a_fp16_per_cycle=0.995383 avg_b_fp16_per_cycle=15.926124 avg_input_fp16_per_cycle=16.921507
+M_METRIC shape=16x16 ROWS=16 COLS=16 M=3 K=256 N=512 row_tiles=1 col_tiles=32 tiles=32 cycles=8232 useful_results=1536 emitted_results=1536 pe_slots=8192 useful_macs=393216 mac_per_cycle=47.766764 spatial_utilization=0.187500000 end_to_end_utilization=0.186588000 spatial_utilization_ppm=187500 end_to_end_utilization_ppm=186588 a_fp16_words=24576 b_fp16_words=131072 input_fp16_words=155648 avg_a_fp16_per_cycle=2.985423 avg_b_fp16_per_cycle=15.922255 avg_input_fp16_per_cycle=18.907677
+M_METRIC shape=16x16 ROWS=16 COLS=16 M=7 K=256 N=512 row_tiles=1 col_tiles=32 tiles=32 cycles=8236 useful_results=3584 emitted_results=3584 pe_slots=8192 useful_macs=917504 mac_per_cycle=111.401651 spatial_utilization=0.437500000 end_to_end_utilization=0.435162000 spatial_utilization_ppm=437500 end_to_end_utilization_ppm=435162 a_fp16_words=57344 b_fp16_words=131072 input_fp16_words=188416 avg_a_fp16_per_cycle=6.962603 avg_b_fp16_per_cycle=15.914522 avg_input_fp16_per_cycle=22.877125
+M_METRIC shape=16x16 ROWS=16 COLS=16 M=17 K=256 N=512 row_tiles=2 col_tiles=32 tiles=64 cycles=16422 useful_results=8704 emitted_results=8704 pe_slots=16384 useful_macs=2228224 mac_per_cycle=135.685300 spatial_utilization=0.531250000 end_to_end_utilization=0.530020000 spatial_utilization_ppm=531250 end_to_end_utilization_ppm=530020 a_fp16_words=139264 b_fp16_words=262144 input_fp16_words=401408 avg_a_fp16_per_cycle=8.480331 avg_b_fp16_per_cycle=15.962976 avg_input_fp16_per_cycle=24.443308
+PASS: Decode256 partial-row shape=16x16 M=1,3,7,17 K=256 N=512 cases=4
+$finish called at time : 411515 ns : File "<LOCAL_WORKSPACE>/d11_256_patch/tb_decode256_m_sweep.sv" Line 147
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Sep 28 16:54:55 2026...

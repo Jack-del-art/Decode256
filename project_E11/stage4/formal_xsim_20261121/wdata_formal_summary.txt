@@ -1,0 +1,26 @@
+Decode256 Stage 4 formal WDATA sweep | Windows XSim 2024.1 | 30/30 PASS
+M=1, N=512, K=256, 256 PE; FIFO capacity 512 FP16 words. Common wave-order ingress, A first, then increasing B column.
+Five unlimited points exactly match the frozen Stage 3 formal CSV. Each point passes numeric, coordinate, tile and conservation checks.
+
+Total external-clock cycles
+Shape            32        40        64       128       256 unlimited
+1x256          4150      3338      2134      1174       790       790
+2x128          4166      3351      2142      1178      1174      1174
+4x64           4198      3377      2158      2134      2134      2134
+8x32           4262      4150      4150      4150      4150      4150
+16x16          8230      8230      8230      8230      8230      8230
+
+Bandwidth stall cycles
+Shape            32        40        64       128       256 unlimited
+1x256          3360      2548      1344       384         0         0
+2x128          2992      2177       968         4         0         0
+4x64           2064      1243        24         0         0         0
+8x32            112         0         0         0         0         0
+16x16             0         0         0         0         0         0
+
+Lowest tested finite WDATA with zero stalls (FP16 words/cycle): 1x256=256, 2x128=256, 4x64=128, 8x32=40, 16x16=32.
+Rate = accepted FP16 words / total cycles. MAC/cycle = 131072 / total cycles.
+Utilization = MAC/cycle / 256. Speedup = 16x16 total cycles at the same WDATA / total cycles.
+External ingress peak includes prefetch; unlimited bypass counts direct ingress. Array boundary peak counts A+B sampled at a DUT edge.
+Global DUT clock stalling represents simulation backpressure with an always-available source and concurrent FIFO prefetch.
+The wrapper has no claim of synthesizability, physical bandwidth control, or wall-clock hardware speed.
